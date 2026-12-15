@@ -843,6 +843,63 @@ html{scroll-padding-top:120px}
 .ly-idea{display:flex;flex-direction:column;gap:6px;margin:18px 0 6px;padding:14px 18px;border-radius:14px;border:1.5px dashed currentColor;background:rgba(255,204,0,.14);max-width:640px}.ly-idea b{font-size:16px}.ly-idea span{font-size:14.5px;line-height:1.5;opacity:.9}
 
 @media(max-width:600px){.abx-kp th,.abx-kp td{font-size:13px;padding:8px 6px}.abx-kp td:not(:first-child),.abx-kp th:not(:first-child){white-space:nowrap;text-align:right}.abx-kp td:first-child{min-width:9em}}
+/* ---- AbexLab v27: dependency, checklist, comparison ---- */
+#abexlab .abx-h3{margin:30px 0 12px;font-size:clamp(19px,1.8vw,23px)}
+#abexlab .abx-dep{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:16px;align-items:stretch;margin-top:18px}
+#abexlab .abx-core{position:relative;border-radius:22px;padding:22px;background:radial-gradient(120% 140% at 100% 0%,#2f6bff 0%,#122046 55%,#0b1226 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:6px;box-shadow:0 18px 40px rgba(11,18,38,.25)}
+#abexlab .abx-core small{font:700 12px/1 Manrope,Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7cf0c5}
+#abexlab .abx-core b{font:800 clamp(26px,2.6vw,34px)/1.05 Manrope,Inter,sans-serif}
+#abexlab .abx-core span{font-size:14.5px;line-height:1.4;opacity:.85}
+#abexlab .abx-out{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px}
+#abexlab .abx-out li{position:relative;background:var(--pcard);border:1px solid var(--pline);border-radius:16px;padding:14px 14px 13px 40px;display:flex;flex-direction:column;gap:3px}
+#abexlab .abx-out li:before{content:"";position:absolute;left:14px;top:17px;width:14px;height:14px;border-radius:50%;background:#2f6bff;box-shadow:0 0 0 4px rgba(47,107,255,.16)}
+#abexlab .abx-out b{font-size:15.5px;line-height:1.25}
+#abexlab .abx-out span{font-size:13.5px;line-height:1.35;color:var(--psoft)}
+#abexlab .abx-chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#abexlab .abx-chk>div{background:var(--pcard);border:1px solid var(--pline);border-radius:var(--r);padding:18px}
+#abexlab .abx-chk-t{margin:0 0 10px;font:800 13px/1 Manrope,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#2f6bff}
+#abexlab .abx-chk ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+#abexlab .abx-chk li{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:10px;padding:11px 0;border-top:1px solid var(--pline)}
+#abexlab .abx-chk li:first-child{border-top:0;padding-top:2px}
+#abexlab .abx-chk li i{grid-row:span 2;font:800 15px/1 Manrope,Inter,sans-serif;font-style:normal;color:#0b1226;background:#7cf0c5;border-radius:10px;width:36px;height:30px;display:grid;place-items:center}
+#abexlab .abx-chk li b{font-size:15.5px;line-height:1.3}
+#abexlab .abx-chk li span{font-size:14px;line-height:1.4;color:var(--psoft)}
+#abexlab .abx-cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px;align-items:stretch}
+#abexlab .abx-c{background:var(--pcard);border:1px solid var(--pline);border-radius:22px;padding:18px 18px 8px}
+#abexlab .abx-c1{background:linear-gradient(180deg,rgba(47,107,255,.09),rgba(124,240,197,.10)),var(--pcard);border:2px solid #2f6bff;box-shadow:0 16px 34px rgba(47,107,255,.16)}
+#abexlab .abx-c-h{margin:0 0 8px;display:flex;flex-direction:column;gap:2px}
+#abexlab .abx-c-h b{font:800 19px/1.2 Manrope,Inter,sans-serif}
+#abexlab .abx-c-h span{font-size:13.5px;color:var(--psoft)}
+#abexlab .abx-c1 .abx-c-h b{color:#2f6bff}
+#abexlab .abx-c dl{margin:0}
+#abexlab .abx-c dl div{padding:10px 0;border-top:1px solid var(--pline)}
+#abexlab .abx-c dt{font:700 11.5px/1.2 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--psoft);margin-bottom:3px}
+#abexlab .abx-c dd{margin:0;font-size:14.5px;line-height:1.4}
+#abexlab .abx-c dd b{color:#2f6bff}
+#abexlab .abx-bars{display:grid;gap:10px;background:var(--pcard);border:1px solid var(--pline);border-radius:var(--r);padding:18px}
+#abexlab .abx-bars>div{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr) 72px;align-items:center;gap:12px}
+#abexlab .abx-bars span{font-size:14.5px;line-height:1.3}
+#abexlab .abx-bars i{display:block;height:16px;border-radius:999px;background:linear-gradient(90deg,#c7cbe0,#a9aec9);width:var(--w)}
+#abexlab .abx-bars .me i{background:linear-gradient(90deg,#2f6bff,#7cf0c5)}
+#abexlab .abx-bars .me2 i{background:linear-gradient(90deg,#7aa0ff,#b9f5df)}
+#abexlab .abx-bars b{font:800 17px/1 Manrope,Inter,sans-serif;text-align:right;white-space:nowrap}
+#abexlab .abx-bars .me b,#abexlab .abx-bars .me span{color:#2f6bff;font-weight:800}
+#abexlab .abx-mkt{background:var(--pcard);border:1px solid var(--pline);border-radius:var(--r);overflow:hidden}
+#abexlab .abx-mkt>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;padding:12px 18px;border-top:1px solid var(--pline);align-items:baseline}
+#abexlab .abx-mkt>div:first-child{border-top:0}
+#abexlab .abx-m-h span{font:700 11.5px/1.2 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--psoft)}
+#abexlab .abx-mkt b{font-size:15px;line-height:1.3}
+#abexlab .abx-mkt b small{display:block;font-weight:500;font-size:12.5px;color:var(--psoft);margin-top:2px}
+#abexlab .abx-mkt>div>span{font-size:14px;line-height:1.35;color:var(--psoft)}
+#abexlab .abx-mkt em{font-style:normal;font-weight:700;font-size:14.5px;line-height:1.35}
+#abexlab .abx-mkt .me{background:linear-gradient(90deg,rgba(47,107,255,.10),rgba(124,240,197,.12))}
+#abexlab .abx-mkt .me b,#abexlab .abx-mkt .me em{color:#2f6bff}
+@media(max-width:900px){#abexlab .abx-cmp{grid-template-columns:minmax(0,1fr)}#abexlab .abx-dep{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#abexlab .abx-chk{grid-template-columns:minmax(0,1fr)}
+ #abexlab .abx-bars>div{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}#abexlab .abx-bars span{grid-column:1/-1}
+ #abexlab .abx-m-h{display:none!important}#abexlab .abx-mkt>div{grid-template-columns:minmax(0,1fr);gap:3px;padding:12px 16px}}
+#abexlab .hpic .row{gap:16px;align-items:baseline}#abexlab .hpic .row span{flex:none}#abexlab .hpic .row b{text-align:right}
+#abexlab .card.acc .n{background:#fff;color:#2f6bff}
 /* ===== GRID & CHROME in hero style ===== */
 #home{background:#16023f}
 .gl{background:#16023f;height:34px;display:grid;place-items:center;position:relative}
@@ -971,7 +1028,7 @@ html{scroll-padding-top:120px}
 .tn-list{min-width:0;flex:1 1 auto}
 @media(max-width:820px){.tn-in{flex-wrap:wrap;row-gap:6px}.tn-sec{order:2;flex:1 1 100%;margin:0;overflow-x:auto;scrollbar-width:none}.tn-sec a{flex:1 0 auto;justify-content:center;padding:0 10px;font-size:13px}.tn-list{order:1;flex:1 1 0}}
 .tn-list[hidden]{display:none!important}
-.q-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(min-width:861px){.q-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 .hx-acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .sh-dl{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;text-decoration:none;color:#fff;font:700 clamp(14px,1.1vw,16px) Montserrat,Inter,sans-serif;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.06);transition:background .2s,transform .2s}
 .sh-dl:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
@@ -1048,6 +1105,67 @@ figure{position:relative}
 .bd-roi .r26 em{display:block;margin-top:3px;font-style:normal;font-size:12px;color:rgba(255,255,255,.9)}
 .bd-roi .r26-acc{background:rgba(31,157,85,.55)}
 @media(max-width:900px){.bd-roi .roi-26{grid-template-columns:1fr 1fr}.bd-roi .r26-h{grid-column:1/-1}}
+
+/* ---- mobile v27 ---- */
+.tn-s{display:none}
+.q-col a em{background:#e3191f}
+@media(max-width:860px){.q-grid{grid-template-columns:minmax(0,1fr)!important;gap:10px}
+ .q-col{padding:14px 14px 12px}.q-col ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .q-col a{font-size:14px;padding:8px;min-height:40px}}
+@media(max-width:420px){.q-col ol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+ .tn-in{flex-wrap:wrap;row-gap:6px;column-gap:8px;padding:6px 12px}
+ .tn-logo img{height:26px;padding:3px 7px}
+ .tn-sec{order:0;flex:1 1 0;min-width:0;margin:0;overflow:visible;padding:3px;gap:2px}
+ .tn-sec a{flex:1 1 0;min-width:0;justify-content:center;padding:0 6px;min-height:32px;font-size:13px}
+ .tn-y,.tn-f{display:none}.tn-s{display:inline}
+ .tn-list{order:1;flex:1 1 100%;margin:0 -12px;padding:0 12px 2px}
+ .tn-list a{min-height:34px;padding:0 12px;font-size:13px}
+ .tn.tn-home .tn-list{display:none}
+ .hx-head{display:none!important}
+ .pv .tl{grid-template-columns:minmax(0,1fr)!important}
+}
+/* stacked tables on phones: row title, then label and value */
+@media(max-width:700px){
+ table.stack{display:block;width:100%;border:0}
+ table.stack thead{display:none}
+ table.stack tbody{display:block}
+ table.stack tr{display:block!important;padding:12px 0!important;border:0!important;border-bottom:1px solid rgba(127,127,127,.25)!important;background:none!important}
+ table.stack td{display:flex!important;justify-content:space-between;align-items:baseline;gap:14px;border:0!important;padding:3px 4px 3px 0!important;text-align:right!important;background:none!important;min-width:0}
+ table.stack td::before{content:attr(data-l);float:none!important;width:auto!important;margin:0!important;flex:0 1 48%;text-align:left;font-weight:500;opacity:.7;font-size:13px}
+ table.stack td:first-child{display:block!important;text-align:left!important;font-weight:700;padding-bottom:6px!important}
+ table.stack td:first-child::before{content:none}
+ table.stack td:nth-child(2):last-child{display:block!important;text-align:left!important}
+ table.stack td:nth-child(2):last-child::before{display:block;margin-bottom:2px!important}
+ table.stack td:empty{display:none!important}
+}
+#daryo .phero .hfacts b,.pv .phero .hfacts b{overflow-wrap:anywhere}
+@media(max-width:820px){
+ .pv .phero .wrap{grid-template-columns:minmax(0,1fr)!important}
+ #daryo .phero .hpic{order:0}
+}
+@media(max-width:700px){
+ .pv .hfacts b{font-size:22px}
+ .pv .hfacts div:last-child:nth-child(odd){grid-column:1/-1}
+}
+.pv .tot .row{background:none!important;border-radius:0!important;padding:7px 0!important;color:inherit}
+.pv .tot .row span{opacity:.85}
+.pv .tot .row strong{text-align:right}
+.pv .tot{display:block!important}
+.pv .tot>span,.pv .tot>b{display:block}
+.pv .tot>b{margin:4px 0 10px}
+#qaytim .steps .card{color:#0d3d37}#qaytim .steps .card h3{color:#0d3d37}
+.ev-s.s2{color:#fff!important}
+#adbus .kick{color:#9a6b00}
+#adbus .phero .kick{color:inherit}
+#adbus a{color:#9a6b00}
+#adbus .phero a,#adbus .pnav a,#adbus .back{color:inherit}
+.pv .big{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+@media(min-width:901px){
+ #abexlab .abx-out{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #abexlab .abx-out li{grid-column:span 2}
+ #abexlab .abx-out li:nth-child(n+4){grid-column:span 3}
+}
 .pv-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px}.pv-top .back{margin-bottom:0}.pv-top .pdl{border:1.5px solid currentColor;background:transparent}.pv-top .pdl:hover{transform:translateY(-1px)}html.pdf .pdl{display:none!important}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style>.ev-band{padding-top:clamp(14px,2vw,22px)!important;padding-bottom:clamp(14px,2vw,22px)!important}
@@ -1067,7 +1185,7 @@ figure{position:relative}
 </defs></svg>
 
 <!-- ============ HOME ============ -->
-<nav class="tn" aria-label="Проекты"><div class="tn-in"><a class="tn-logo" href="#"><img src="logo.png" alt="MAKRO"></a><div class="tn-sec"><a href="#" data-s="p">Проекты 2027</a><a href="#budget" data-s="b">Бюджет 2027</a><a href="#ideas" data-s="i">Внутренние идеи</a></div><div class="tn-list" id="tnList"></div></div></nav>
+<nav class="tn" aria-label="Проекты"><div class="tn-in"><a class="tn-logo" href="#"><img src="logo.png" alt="MAKRO"></a><div class="tn-sec"><a href="#" data-s="p">Проекты<span class="tn-y"> 2027</span></a><a href="#budget" data-s="b">Бюджет<span class="tn-y"> 2027</span></a><a href="#ideas" data-s="i"><span class="tn-f">Внутренние идеи</span><span class="tn-s">Идеи</span></a></div><div class="tn-list" id="tnList"></div></div></nav>
 <div id="home">
 <section class="hx" aria-label="Проекты MAKRO 2027">
 <div class="hx-in">
@@ -1434,13 +1552,13 @@ figure{position:relative}
 <section class="band"><div class="wrap">
 <p class="kick">Пакеты</p><h2>Три пакета на выбор</h2>
 <div class="scroll"><table class="ptab stack rv"><thead><tr><th>Что входит</th><th>«Старт»</th><th>«Кампания»</th><th>«Новый Makro»</th></tr></thead><tbody>
-<tr><td>Интервью с руководством: видео и статья</td><td class="yes">Да</td><td class="yes">Да</td><td class="yes">Да</td></tr>
-<tr><td>«Полка 999»: анонсы на Daryo</td><td>4 недели</td><td>3 месяца</td><td>3 месяца</td></tr>
-<tr><td>Сериал «Новый Makro»</td><td class="no">Нет</td><td>2 серии</td><td>6 серий</td></tr>
-<tr><td>«Сделано у нас»</td><td class="no">Нет</td><td>2 истории</td><td>4 истории</td></tr>
-<tr><td>Социальная программа</td><td class="no">Нет</td><td>Запуск</td><td>Запуск и итоги</td></tr>
-<tr><td>Посты в Telegram и Instagram</td><td class="yes">Да</td><td class="yes">Да</td><td class="yes">Да</td></tr>
-<tr><td>Отчёт по результатам</td><td>Итоговый</td><td>Ежемесячный</td><td>Ежемесячный</td></tr>
+<tr><td data-l="Что входит">Интервью с руководством: видео и статья</td><td class="yes" data-l="«Старт»">Да</td><td class="yes" data-l="«Кампания»">Да</td><td class="yes" data-l="«Новый Makro»">Да</td></tr>
+<tr><td data-l="Что входит">«Полка 999»: анонсы на Daryo</td><td data-l="«Старт»">4 недели</td><td data-l="«Кампания»">3 месяца</td><td data-l="«Новый Makro»">3 месяца</td></tr>
+<tr><td data-l="Что входит">Сериал «Новый Makro»</td><td class="no" data-l="«Старт»">Нет</td><td data-l="«Кампания»">2 серии</td><td data-l="«Новый Makro»">6 серий</td></tr>
+<tr><td data-l="Что входит">«Сделано у нас»</td><td class="no" data-l="«Старт»">Нет</td><td data-l="«Кампания»">2 истории</td><td data-l="«Новый Makro»">4 истории</td></tr>
+<tr><td data-l="Что входит">Социальная программа</td><td class="no" data-l="«Старт»">Нет</td><td data-l="«Кампания»">Запуск</td><td data-l="«Новый Makro»">Запуск и итоги</td></tr>
+<tr><td data-l="Что входит">Посты в Telegram и Instagram</td><td class="yes" data-l="«Старт»">Да</td><td class="yes" data-l="«Кампания»">Да</td><td class="yes" data-l="«Новый Makro»">Да</td></tr>
+<tr><td data-l="Что входит">Отчёт по результатам</td><td data-l="«Старт»">Итоговый</td><td data-l="«Кампания»">Ежемесячный</td><td data-l="«Новый Makro»">Ежемесячный</td></tr>
 </tbody></table></div>
 <p class="note"><b>Стоимость пакетов в презентации не указана.</b> Daryo предлагает обсудить цену на встрече. В переписке Daryo обещает на встрече уникальные условия и добавляет полноценное интервью с руководителями с анонсом на сайте, в Telegram и Instagram.</p>
 </div></section>
@@ -1462,29 +1580,156 @@ figure{position:relative}
 <section class="band phero"><div class="wrap"><div>
 <div class="pv-top"><a class="back" href="#">← Все проекты MAKRO 2027</a><a class="back pdl" href="files/p/MAKRO-2027-AbexLab.pdf" target="_blank" rel="noopener">Скачать PDF <span aria-hidden="true">↓</span></a></div>
 <p class="mono">Abex<span>Lab</span></p>
-<p class="kick">Агентство развития бизнеса полного цикла</p>
-<h1>Партнёр MAKRO по digital-развитию</h1>
-<p class="lead">MAKRO уже работает с AbexLab: агентство ведёт карту лояльности, сайт и приложение Makro и сейчас улучшает систему целиком. 15.12.2026 AbexLab прислали КП на 2027 год: сайт, приложение, CRM и серверы у одной команды за 21,9 млн сум в месяц.</p>
-<div class="hfacts rv"><div><b>14 млн сум</b><span>в месяц сейчас за поддержку сайта и приложения</span></div><div><b>2 года</b><span>программа лояльности без контроля</span></div><div><b>21,9 млн сум</b><span>в месяц по КП на 2027 год за весь пакет</span></div></div>
+<p class="kick">CRM, сайт и приложение MAKRO · первый проект в очереди</p>
+<h1>Партнёр MAKRO по CRM и digital-развитию</h1>
+<p class="lead">AbexLab с 2024 года поддерживает сайт и приложение Makro и ведёт карту лояльности. Через эту систему работают CRM, кешбэк, розыгрыши и акции, поэтому её надёжность нужна до запуска остальных проектов. 15.12.2026 AbexLab прислали КП на 2027 год: сайт, приложение, CRM и серверы у одной команды за 21,9 млн сум в месяц.</p>
+<div class="hfacts rv"><div><b>1 этап</b><span>первый в очереди проектов 2027</span></div><div><b>с 2024</b><span>поддерживают сайт и приложение Makro</span></div><div><b>21,9 млн сум</b><span>в месяц по КП за весь пакет</span></div></div>
 </div><div class="hpic rv">
-<div class="row"><span>Статус</span><b>Работаем</b></div>
-<div class="row"><span>Ведут</span><b>Карта, сайт и приложение</b></div>
-<div class="row"><span>Уже добавили</span><b>Карту маркетов и маршрут</b></div>
-<div class="row"><span>КП на 2027</span><b>Получено, 21,9 млн в месяц</b></div>
+<div class="row"><span>Очередь</span><b>1 этап, первым</b></div>
+<div class="row"><span>Статус</span><b>Работаем с 2024</b></div>
+<div class="row"><span>Ведут</span><b>CRM, карту, сайт и приложение</b></div>
+<div class="row"><span>КП на 2027</span><b>Получено 15.12.2026</b></div>
 </div></div></section>
-<section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="1"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l hi">Высокая важность для MAKRO</span><span class="ev-s s1">1 этап · в первую очередь</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>AbexLab уже ведёт карту лояльности и сайт и улучшает систему. Одна программа вместо нескольких вернёт контроль над CRM, кешбэком и компенсациями.</dd></div><div><dt>Главный риск или условие</dt><dd>КП получено: пакет 21,9 млн сум в месяц, на 7,9 млн больше нынешних 14 млн. Цена фиксируется при подписании до 31.12.2026. KPI в КП нет.</dd></div></dl></div></div></section>
+<section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="1"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l hi">Высокая важность для MAKRO</span><span class="ev-s s1">1 этап · первым</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>Основа для других проектов: CRM, карта лояльности, кешбэк и акции в приложении работают через систему, которую ведёт AbexLab. С 2024 года поддерживают сайт и приложение MAKRO, внедрять заново не нужно, интеграция проще. По КП берут на себя контроль CRM и серверов 24/7 и 40 часов разработки в месяц.</dd></div><div><dt>Главный риск или условие</dt><dd>Условие: цена 21,9 млн сум в месяц фиксируется на 12 месяцев при подписании до 31.12.2026. Это на 7,9 млн больше нынешних 14 млн. KPI нужно закрепить в договоре.</dd></div></dl></div></div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Почему первым в очереди</p><h2>От CRM зависят другие проекты</h2>
+<p class="sub">Карта лояльности, кешбэк, розыгрыши и акции в приложении работают через CRM, которую ведёт AbexLab. Чтобы они работали без перебоев, систему нужно укрепить в первую очередь.</p>
+<div class="abx-dep rv"><div class="abx-core"><small>Основа</small><b>CRM Makro</b><span>ведёт AbexLab: сайт, приложение, CRM и серверы</span></div>
+<ul class="abx-out"><li><b>Карта лояльности и кешбэк</b><span>QR-код в Makro App, начисления</span></li><li><b>Розыгрыши</b><span>чеки из приложения и шансы участников</span></li><li><b>Конструктор акций</b><span>по КП: январь–февраль</span></li><li><b>Баллы на кассах</b><span>по КП: май–июнь</span></li><li><b>Подписка Makro Plus</b><span>внутренняя идея опирается на ту же карту</span></li></ul></div>
+<div class="grid" style="margin-top:18px">
+<div class="card acc rv"><span class="n">1</span><h3>Система уже работает</h3><p>В CRM уже есть чеки из приложения, шансы в розыгрышах, магазины, покупатели, роли и доступы. Данные покупателей хранятся на серверах Makro, внедрять заново не нужно.</p></div>
+<div class="card rv"><span class="n">2</span><h3>Интеграция проще</h3><p>AbexLab знает систему изнутри: сайт, приложение и CRM уже связаны. У готовых платформ внедрение и связь с кассой и приложением идут отдельным проектом.</p></div>
+<div class="card rv"><span class="n">3</span><h3>Одна команда за всё</h3><p>Сайт, приложение, CRM и серверы у одного подрядчика и в одном счёте. Сбой на любом участке видно сразу, без поиска виноватого между подрядчиками.</p></div>
+<div class="card rv"><span class="n">4</span><h3>Берут на себя часть работы</h3><p>Контроль CRM и серверов 24/7, реакция на сбой за 30 минут, выезд при аварии, 40 часов разработки и отчёт каждый месяц.</p></div>
+</div>
+<div class="big rv" style="margin-top:18px">
+<div><b>2024</b><span>с этого года поддерживают сайт и приложение Makro</span></div>
+<div><b>4 продукта</b><span>у одной команды: сайт, приложение, CRM и серверы</span></div>
+<div><b>30 мин</b><span>реакция на критичный сбой, ежедневно 09:00–23:00</span></div>
+<div><b>24/7</b><span>удалённый контроль CRM и серверов</span></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="status">КП получено 15.12.2026</span>
+<p class="kick">КП AbexLab на 2027 год</p><h2>Пакет «Makro Partner»: сайт, приложение, CRM и серверы</h2>
+<p class="sub">Всё цифровое у Makro ведёт одна команда и в одном счёте. Цены в КП окончательные, без НДС.</p>
+<div class="big rv">
+<div><b>21,9 млн сум</b><span>в месяц за весь пакет</span></div>
+<div><b>+7,9 млн сум</b><span>в месяц к нынешним 14 млн, 94,8 млн за год (наш расчёт)</span></div>
+<div><b>9 млн сум</b><span>в месяц экономия против цен без пакета, 108 млн за год</span></div>
+</div>
+<div class="scroll" style="margin-top:18px"><table class="ptab rv abx-kp"><thead><tr><th>Что входит, сум в месяц</th><th>Отдельно</th><th>В пакете</th></tr></thead><tbody>
+<tr><td data-l="Что входит">Сайт и приложение: поддержка, как сейчас</td><td data-l="Отдельно">14 000 000</td><td data-l="В пакете">14 000 000</td></tr>
+<tr><td data-l="Что входит">CRM Care: контроль 24/7, 2 выезда, 40 часов разработки в месяц</td><td data-l="Отдельно">13 000 000</td><td data-l="В пакете">7 900 000</td></tr>
+<tr><td data-l="Что входит">Поддержка серверов: мониторинг, защита, резервные копии</td><td data-l="Отдельно">3 900 000</td><td data-l="В пакете">0</td></tr>
+<tr><td data-l="Что входит"><b>Итого в месяц</b></td><td data-l="Отдельно"><b>30 900 000</b></td><td data-l="В пакете"><b>21 900 000</b></td></tr>
+</tbody></table></div>
+<h3 class="abx-h3">Чек-лист CRM Care: что входит</h3>
+<div class="abx-chk rv">
+<div><p class="abx-chk-t">Надёжность каждый день</p><ol>
+<li><i>01</i><b>Удалённый контроль CRM и серверов 24/7</b><span>сбой видно сразу, а не после звонка из магазина</span></li>
+<li><i>02</i><b>Выезд в офис Makro при аварии</b><span>пропали питание, интернет или отказало оборудование, до 2 выездов в месяц</span></li>
+<li><i>03</i><b>Реакция на критичный сбой за 30 минут</b><span>временное восстановление до 2 часов</span></li>
+<li><i>04</i><b>Ежедневные резервные копии</b><span>и проверка восстановления раз в месяц</span></li></ol></div>
+<div><p class="abx-chk-t">Развитие каждый месяц</p><ol>
+<li><i>05</i><b>До 40 часов разработки</b><span>новые поля, отчёты, правки и новые функции; неиспользованные часы не переносятся</span></li>
+<li><i>06</i><b>Задачи маркетинга и IT Makro</b><span>в общем канале, приоритет по плану Makro</span></li>
+<li><i>07</i><b>Пользователи, роли и доступы</b><span>учётные записи, сброс паролей, журнал действий</span></li>
+<li><i>08</i><b>Отчёт каждый месяц</b><span>что сделано, сколько часов, какие были сбои</span></li></ol></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Сравнительный анализ из КП</p><h2>Своя CRM или готовая платформа лояльности</h2>
+<p class="sub">AbexLab сравнили систему Makro с готовыми платформами по ценам с официальных сайтов на 15.12.2026. Цены готовых платформ указаны без внедрения и связи с кассой Artix.</p>
+<div class="abx-cmp rv">
+<div class="abx-c abx-c1"><p class="abx-c-h"><b>Своя CRM Makro</b><span>с AbexLab, Узбекистан</span></p><dl>
+<div><dt>Процессы Makro</dt><dd>Уже работают и развиваются по плану Makro</dd></div>
+<div><dt>Данные покупателей</dt><dd>На серверах Makro</dd></div>
+<div><dt>Плата за систему</dt><dd><b>0 сум</b>, система уже у Makro</dd></div>
+<div><dt>Разработка под Makro</dt><dd>40 часов в месяц входят в CRM Care</dd></div>
+<div><dt>Первый год</dt><dd><b>94,8 млн</b> в пакете, 156 млн отдельно, с поддержкой и разработкой</dd></div></dl></div>
+<div class="abx-c"><p class="abx-c-h"><b>Mindbox</b><span>готовая платформа, Россия</span></p><dl>
+<div><dt>Процессы Makro</dt><dd>Внедрение и связь с кассой и приложением отдельно, цена не опубликована</dd></div>
+<div><dt>Данные покупателей</dt><dd>В облаке Mindbox, на своих серверах за отдельную плату</dd></div>
+<div><dt>Плата за систему</dt><dd>От ≈22 млн сум в месяц, тариф Standard</dd></div>
+<div><dt>Разработка под Makro</dt><dd>Цена не опубликована</dd></div>
+<div><dt>Первый год</dt><dd>От 264 млн, только тариф</dd></div></dl></div>
+<div class="abx-c"><p class="abx-c-h"><b>RS.Global Loyalty&amp;CRM</b><span>«Астор», Россия</span></p><dl>
+<div><dt>Процессы Makro</dt><dd>Внедрение отдельным проектом, цена индивидуальная</dd></div>
+<div><dt>Данные покупателей</dt><dd>На сайте не указано</dd></div>
+<div><dt>Плата за систему</dt><dd>Лицензия от ≈220 млн сум разово</dd></div>
+<div><dt>Разработка под Makro</dt><dd>От ≈587 тыс. сум за час, 40 часов ≈23,5 млн в месяц</dd></div>
+<div><dt>Первый год</dt><dd>От 220 млн, только лицензия</dd></div></dl></div>
+</div>
+<h3 class="abx-h3">Первый год, млн сум, без внедрения</h3>
+<div class="abx-bars rv">
+<div class="me"><span>Своя CRM, пакет «Makro Partner»</span><i style="--w:35.9%"></i><b>94,8</b></div>
+<div class="me2"><span>Своя CRM, CRM Care отдельно</span><i style="--w:59.1%"></i><b>156</b></div>
+<div><span>RS.Global, только лицензия</span><i style="--w:83.3%"></i><b>от 220</b></div>
+<div><span>Mindbox Standard, только тариф</span><i style="--w:100%"></i><b>от 264</b></div>
+</div>
+<div class="big rv" style="margin-top:18px">
+<div><b>от 9 млн сум</b><span>в месяц экономии против Mindbox Standard, от 108 млн в год</span></div>
+<div><b>≈32 млн сум</b><span>в месяц экономии против Mindbox с рассылками, ≈384 млн в год</span></div>
+<div><b>≈17 месяцев</b><span>CRM Care стоит одна лицензия RS.Global, разница в первый год от 64 млн</span></div>
+</div>
+<p class="sub" style="margin-top:8px">Экономия посчитана в КП от цены CRM Care без пакета, 13 млн сум в месяц. В пакете CRM Care стоит 7,9 млн.</p>
+<h3 class="abx-h3">Сколько стоят платформы лояльности</h3>
+<div class="abx-mkt rv">
+<div class="abx-m-h"><span>Система</span><span>В Узбекистане</span><span>Цена в сумах</span></div>
+<div class="me"><b>Abex CRM Care<small>Abex, Узбекистан</small></b><span>работает у Makro, внедрять заново не нужно</span><em>13 млн в месяц</em></div>
+<div><b>Mindbox Standard<small>Россия</small></b><span>клиенты: EVOS, iSpace.uz и другие</span><em>от ≈22 млн в месяц</em></div>
+<div><b>Mindbox: лояльность и рассылки<small>Россия, расчёт Sostav</small></b><span>при 100 тыс. покупателей</span><em>≈45 млн в месяц</em></div>
+<div><b>RS.Global Loyalty&amp;CRM<small>«Астор», Россия</small></b><span>нет данных</span><em>≈220 млн разово и ≈587 тыс. за час работ</em></div>
+<div><b>Manzana Loyalty<small>Россия</small></b><span>Baraka Market</span><em>по запросу</em></div>
+<div><b>Loymax<small>Россия</small></b><span>нет данных</span><em>по запросу</em></div>
+<div><b>Set Loyalty<small>CSI, Россия</small></b><span>Zahratun</span><em>индивидуально</em></div>
+<div><b>kilbil<small>Россия</small></b><span>не заявлено, есть связь с Artix</span><em>≈279 тыс. в месяц за кассу; 13 млн — это ≈47 касс</em></div>
+</div>
+<p class="note"><b>Источник.</b> Сравнение из КП AbexLab от 15.12.2026. Цены вендоров с mindbox.ru/tariffs, sostav.ru (04.02.2026), astorsoft.ru и kilbil.ru/price на 15.12.2026, пересчёт по курсу ЦБ РУз на ту же дату. Цены Mindbox и работы RS.Global без НДС, все без внедрения и связи с кассой. Платформы для малого бизнеса (BILLZ, REGOS, UDS) рассчитаны до 3 филиалов, цена для сетей не опубликована.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">По КП</p><h2>Система остаётся активом Makro</h2>
+<p class="sub">В отличие от подписки на готовую платформу, своя CRM остаётся у Makro.</p>
+<div class="grid">
+<div class="card acc rv"><span class="n">1</span><h3>Исходный код и права у Makro</h3><p>Исключительные права на CRM и исходный код переходят к Makro после полной оплаты работ, по договору. Код, документацию и доступы к репозиторию передают по запросу.</p></div>
+<div class="card rv"><span class="n">2</span><h3>Можно продавать партнёрам</h3><p>Makro может лицензировать или продавать свою CRM другим компаниям. Право передавать встроенные инструменты Abex закрепляется в договоре CRM Care.</p></div>
+<div class="card rv"><span class="n">3</span><h3>AbexLab сопровождает</h3><p>Поддержка и развитие системы, а также внедрение и поддержка у партнёров Makro, если они появятся, по отдельному тарифу.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">План работ из КП</p><h2>Путь от надёжности к кассам</h2>
+<p class="sub">Сначала надёжность, затем то, что быстрее окупается. Темп зависит от бюджета Makro.</p>
+<div class="tl rv">
+<div><b>Декабрь–январь</b><span>Стабильность: CRM Care и поддержка серверов, аудит безопасности, резервное питание и связь</span></div>
+<div><b>Январь–февраль</b><span>Конструктор акций: маркетинг запускает акции сам</span></div>
+<div><b>Март–апрель</b><span>Своя лояльность: баллы и кешбэк в CRM, правила под контролем Makro</span></div>
+<div><b>Май–июнь</b><span>CRM на кассах: баллы и чеки в момент покупки, дальше аналитика</span></div>
+</div>
+<div class="grid" style="margin-top:18px">
+<div class="card acc rv"><h3>Цена на 12 месяцев</h3><p>Цены фиксируются на год при подписании до 31 декабря 2026. Старт за 3 рабочих дня, без паузы в работе.</p></div>
+<div class="card rv"><h3>Без НДС</h3><p>AbexLab — резидент IT Park с 29.11.2024, сертификат № 3477. НДС не начисляется до 1 января 2028. Поставщик с НДС добавил бы 12%, это 2 628 000 сум в месяц.</p></div>
+<div class="card rv"><h3>Сверх лимита</h3><p>Больше 40 часов разработки или 2 выездов в месяц — 300 000 сум за час.</p></div>
+<div class="card rv"><h3>Без пакета</h3><p>CRM Care отдельно — 13 млн сум в месяц, первый месяц 6,5 млн.</p></div>
+</div>
+</div></section>
 
 <section class="band"><div class="wrap">
 <p class="kick">Сейчас</p><h2>Что AbexLab делает для MAKRO</h2>
 <div class="grid">
 <div class="card acc rv"><h3>Карта лояльности</h3><p>Ведут полностью: работа карты, данные покупателей, начисления.</p></div>
-<div class="card rv"><h3>Сайт MAKRO</h3><p>Поддержка и развитие сайта. Вместе с картой это 14 млн сум.</p></div>
+<div class="card rv"><h3>Сайт MAKRO</h3><p>Поддержка и развитие сайта. Вместе с приложением это 14 млн сум в месяц.</p></div>
 <div class="card rv"><h3>Улучшение системы</h3><p>Сверх поддержки уже добавили геолокацию и дорабатывают систему целиком. MAKRO передаёт им данные для развития сайта и карты.</p></div>
 <div class="card rv"><h3>Помощь с RS Loyalty</h3><p>Их разработчик помогает с вопросами по прежней платформе лояльности, которые сейчас не работают.</p></div>
 </div></div></section>
 
 <section class="band"><div class="wrap">
-<p class="kick">Отчёт AbexLab, декабрь 2026</p><h2>Что сделали в приложении Makro</h2>
+<p class="kick">Уже сделано · отчёт AbexLab, декабрь 2026</p><h2>Что сделали в приложении Makro</h2>
 <p class="sub">Короткий отчёт AbexLab за последние недели перед Новым годом.</p>
 <div class="big rv">
 <div><b>9.8.6</b><span>новая версия в Google Play и App Store для всех</span></div>
@@ -1509,68 +1754,23 @@ figure{position:relative}
 </div></section>
 
 <section class="band"><div class="wrap">
-<span class="status">КП получено 15.12.2026</span>
-<p class="kick">КП AbexLab на 2027 год</p><h2>Пакет «Makro Partner»: сайт, приложение, CRM и серверы</h2>
-<p class="sub">Всё цифровое у Makro ведёт одна команда и в одном счёте. Цены в КП окончательные, без НДС.</p>
-<div class="big rv">
-<div><b>21,9 млн сум</b><span>в месяц за весь пакет</span></div>
-<div><b>+7,9 млн сум</b><span>в месяц к нынешним 14 млн, 94,8 млн за год (наш расчёт)</span></div>
-<div><b>9 млн сум</b><span>в месяц экономия против цен без пакета, 108 млн за год</span></div>
-</div>
-<div class="scroll" style="margin-top:18px"><table class="ptab rv abx-kp"><thead><tr><th>Что входит, сум в месяц</th><th>Отдельно</th><th>В пакете</th></tr></thead><tbody>
-<tr><td data-l="Что входит">Сайт и приложение: поддержка, как сейчас</td><td data-l="Отдельно">14 000 000</td><td data-l="В пакете">14 000 000</td></tr>
-<tr><td data-l="Что входит">CRM Care: контроль 24/7, 2 выезда, 40 часов разработки в месяц</td><td data-l="Отдельно">13 000 000</td><td data-l="В пакете">7 900 000</td></tr>
-<tr><td data-l="Что входит">Поддержка серверов: мониторинг, защита, резервные копии</td><td data-l="Отдельно">3 900 000</td><td data-l="В пакете">0</td></tr>
-<tr><td data-l="Что входит"><b>Итого в месяц</b></td><td data-l="Отдельно"><b>30 900 000</b></td><td data-l="В пакете"><b>21 900 000</b></td></tr>
-</tbody></table></div>
-<div class="grid" style="margin-top:18px">
-<div class="card acc rv"><h3>Надёжность каждый день</h3><ul class="ticks"><li>Удалённый контроль CRM и серверов 24/7</li><li>Реакция на критичный сбой за 30 минут, временное восстановление до 2 часов</li><li>Выезд в офис Makro при аварии, до 2 раз в месяц</li><li>Ежедневные резервные копии, проверка восстановления раз в месяц</li></ul></div>
-<div class="card acc rv"><h3>Развитие каждый месяц</h3><ul class="ticks"><li>До 40 часов разработки: новые поля, отчёты, правки, новые функции</li><li>Задачи маркетинга и IT в одном канале, приоритет по плану Makro</li><li>Пользователи, роли и доступы</li><li>Отчёт каждый месяц: что сделано, сколько часов, какие были сбои</li></ul></div>
-<div class="card rv"><h3>Система остаётся у Makro</h3><p>По КП исключительные права на CRM и исходный код переходят к Makro после полной оплаты работ, по договору. Makro сможет продавать или лицензировать свою CRM партнёрам.</p></div>
-</div>
-<h3 style="margin-top:26px">Дорожная карта из КП</h3>
-<div class="tl rv">
-<div><b>Декабрь–январь</b><span>Стабильность: CRM Care и поддержка серверов, аудит безопасности, резервное питание и связь</span></div>
-<div><b>Январь–февраль</b><span>Конструктор акций: маркетинг запускает акции сам</span></div>
-<div><b>Март–апрель</b><span>Своя лояльность: баллы и кешбэк в CRM, правила под контролем Makro</span></div>
-<div><b>Май–июнь</b><span>CRM на кассах: баллы и чеки в момент покупки, дальше аналитика</span></div>
-</div>
-<p class="sub" style="margin-top:10px">Темп по КП зависит от бюджета Makro.</p>
-<div class="grid" style="margin-top:18px">
-<div class="card acc rv"><h3>Цена на 12 месяцев</h3><p>Цены фиксируются на год при подписании до 31 декабря 2026. Старт за 3 рабочих дня, без паузы в работе.</p></div>
-<div class="card rv"><h3>Без НДС</h3><p>По КП AbexLab — резидент IT Park, НДС не начисляется до 1 января 2028, весь срок цен в это укладывается.</p></div>
-<div class="card rv"><h3>Сверх лимита</h3><p>Больше 40 часов разработки или 2 выездов в месяц — 300 000 сум за час. Неиспользованные часы не переносятся.</p></div>
-<div class="card rv"><h3>Без пакета</h3><p>CRM Care отдельно — 13 млн сум в месяц, первый месяц 6,5 млн.</p></div>
-</div>
-<p class="note"><b>Сравнение из КП.</b> По расчёту AbexLab, готовые платформы лояльности стоят от 22 млн сум в месяц только за систему, без сайта, приложения, внедрения и связи с кассой. Это цифры AbexLab, MAKRO их не проверяло. KPI в КП не указаны.</p>
-</div></section>
-
-<section class="band"><div class="wrap">
-<p class="kick">Переговоры</p><h2>Что обсуждаем с AbexLab</h2>
-<div class="grid">
-<div class="card acc rv"><h3>Доработки</h3><p>AbexLab дорабатывает то, что текущая система лояльности не покрывает.</p></div>
-<div class="card acc rv"><h3>Фиксированная сумма</h3><p>В КП пакет фиксирован на 12 месяцев: 21,9 млн сум в месяц, 40 часов разработки входят. Обсуждаем.</p></div>
-<div class="card rv"><h3>Два варианта оплаты</h3><p>Оплата деньгами или бартер: вместо оплаты MAKRO делает рекламу AbexLab, и доработки обходятся без расходов деньгами.</p></div>
-<div class="card rv"><h3>Опросы</h3><p>Дальнейшая разработка опросов требует доплаты. Решение пока обсуждаем.</p></div>
-</div>
-</div></section>
-
-<section class="band"><div class="wrap">
 <p class="kick">Почему это важно</p><h2>Программа лояльности 2 года без контроля</h2>
 <div class="grid two">
 <div class="card rv"><h3>Кто такие RS Loyalty</h3><p>Компания Redstart, сайт rsloyalty.ru. Делают программы лояльности под ключ или на готовых платформах: мобильное приложение, электронные карты, подключение к кассе, аналитика. Работают с розницей, ресторанами, кинотеатрами и АЗС.</p><p style="margin-top:8px">MAKRO раньше работало с RS Loyalty, потом отключило ради экономии. Это была полная CRM-экосистема.</p></div>
 <div class="card rv"><h3>Что происходит сейчас</h3><ul class="ticks"><li>Уже 2 года за программой со стороны MAKRO никто не следит</li><li>С перебоями работают карта лояльности и данные на сайт</li><li>Сбоят компенсации и кешбэк внутри программы</li><li>AbexLab пока помогает закрывать вопросы</li></ul></div>
 </div>
-<div class="card acc rv" style="margin-top:16px"><h3>Что предлагает AbexLab</h3><p>Взять на себя всю экосистему: CRM, карту лояльности и сайт в одной программе. Похожий проект предлагали и раньше, тогда решения не приняли. КП получено 15.12.2026, подробности выше.</p></div>
+<div class="card acc rv" style="margin-top:16px"><h3>Что предлагает AbexLab</h3><p>Взять на себя всю экосистему: CRM, карту лояльности, сайт и приложение в одном пакете. КП получено 15.12.2026, подробности выше.</p></div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<p class="kick">Для MAKRO</p><h2>Что есть в КП и как двигаться</h2>
-<div class="grid two">
-<div class="card rv"><h3>Что мы просили и что пришло</h3><ul class="ticks"><li>Функции CRM: есть, CRM Care с контролем 24/7 и 40 часами разработки</li><li>Лояльность, кешбэк и компенсации в одной программе: баллы и кешбэк в CRM по плану март–апрель, компенсации отдельно не описаны</li><li>Связь с сайтом и приложением: есть, всё в одном пакете</li><li>Доплата сверх 14 млн: 7,9 млн сум в месяц. Сроки есть, KPI нет</li></ul></div>
-<div class="card rv"><h3>Как предлагаем развивать сотрудничество</h3><ul class="ticks"><li>КП по всей экосистеме получено</li><li>Сравнить с отдельной платформой лояльности</li><li>Согласовать объём, доплату и KPI на созвоне</li><li>Ежемесячный отчёт по работе карты и CRM: в КП есть</li></ul><p style="margin-top:10px">Это наше предложение по шагам, с AbexLab ещё не согласовано.</p></div>
+<p class="kick">Следующие шаги</p><h2>От КП к старту работ</h2>
+<div class="tl rv">
+<div><b>1. Созвон на 30 минут</b><span>Согласовать пакет и порядок работ</span></div>
+<div><b>2. Договор</b><span>Договор или допсоглашение к действующему</span></div>
+<div><b>3. Старт за 3 дня</b><span>Контроль 24/7 и аудит серверов, без паузы в работе</span></div>
 </div>
-<p class="note"><b>Срок.</b> Цена держится, если подписать до 31 декабря 2026. Следующие шаги по КП: созвон на 30 минут, договор или допсоглашение к действующему, старт за 3 дня.</p>
+<div class="card rv" style="margin-top:18px"><h3>Что согласовать на созвоне</h3><ul class="ticks"><li>KPI работы CRM и карты лояльности, закрепить в договоре</li><li>Объём работ и доплату 7,9 млн сум в месяц сверх нынешних 14 млн</li><li>Часть оплаты бартером: MAKRO делает рекламу AbexLab</li><li>Компенсации в программе лояльности: в КП отдельно не описаны</li><li>Опросы в приложении: дальнейшая разработка за доплату</li></ul></div>
+<p class="note"><b>Срок.</b> Цена держится, если подписать до 31 декабря 2026.</p>
 </div></section>
 <section class="band"><div class="wrap"><p class="kick">Контакты партнёра</p><h2>С кем связаться</h2><p class="sub">Контакты со стороны партнёра, чтобы обращаться к нему напрямую.</p><div class="contact"><div class="card"><div class="who">Зафар Якубов</div><div class="role">Операционный директор Abex, менеджер по MAKRO</div>Телефон: <a href="tel:+998330331533">+998 33 033 15 33</a><br>Почта: <a href="mailto:support@abexlab.uz">support@abexlab.uz</a><br>Сайт: <a href="https://abexlab.uz" target="_blank" rel="noopener">abexlab.uz</a><div class="src">Источник: КП AbexLab, 15.12.2026</div></div><div class="card"><div class="who">AbexLab</div><div class="role">Общие контакты агентства</div>Telegram: <a href="https://t.me/abexlab" target="_blank" rel="noopener">@abexlab</a><br>Почта: <a href="mailto:info@abexlab.com">info@abexlab.com</a><br>Сайт: <a href="https://abexlab.com/ru/" target="_blank" rel="noopener">abexlab.com</a><div class="src">Источник: сайт abexlab.com</div></div></div></div></section><div class="pfoot band"><div class="wrap"><a href="#">← Все проекты MAKRO 2027</a> · Цифры и условия взяты из материалов партнёра. Пометки показывают, что нужно уточнить.</div></div></div>
 <!-- ============ UZUM ============ -->
@@ -1582,7 +1782,7 @@ figure{position:relative}
 <p class="lead">«Фиолетовые цены» по карте Uzum на полке Makro и повышенный кешбэк в привилегиях Uzum. Продвижение в каналах банка и в магазинах Makro за счёт Uzum.</p>
 <div class="hfacts rv"><div><b>2,1+ млн</b><span>MAC платёжной карты</span></div><div><b>3,2+ млн</b><span>MAU приложения</span></div><div><b>7+ млн</b><span>выпущенных карт</span></div></div>
 </div><div class="hpic rv"><img src="img/uz-hero.jpg" alt="Корзина с продуктами, пакет Makro и карта Uzum"></div></div></section>
-<section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="1"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l hi">Высокая важность для MAKRO</span><span class="ev-s s1">1 этап · первым</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>Трафик и оборот: аудитория 3,2+ млн MAU, по КП +160 млн сум оборота по картам Uzum за 3 месяца.</dd></div><div><dt>Главный риск или условие</dt><dd>Кешбэк 10% целиком за счёт MAKRO и снижает маржу. Окупаемость нужно посчитать до запуска.</dd></div></dl></div></div></section>
+<section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="1"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l hi">Высокая важность для MAKRO</span><span class="ev-s s1">1 этап · в первую очередь</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>Трафик и оборот: аудитория 3,2+ млн MAU, по КП +160 млн сум оборота по картам Uzum за 3 месяца.</dd></div><div><dt>Главный риск или условие</dt><dd>Кешбэк 10% целиком за счёт MAKRO и снижает маржу. Окупаемость нужно посчитать до запуска.</dd></div></dl></div></div></section>
 
 <section class="band"><div class="wrap">
 <p class="kick">По КП Uzum Bank</p><h2>Что получит MAKRO</h2>
@@ -2152,7 +2352,7 @@ figure{position:relative}
 <div><b>+34%</b><span>бытовая химия, сентябрь к августу</span></div>
 <div><b>−79%</b><span>зоотовары, сентябрь к августу (в августе было +1 590%)</span></div>
 </div>
-<div class="scroll" style="margin-top:16px"><table class="ptab stack rv"><thead><tr><th>Категория</th><th>Подкатегория</th><th>Рост за месяц</th><th>Доля в категории</th><th>Средняя цена, сум</th></tr></thead><tbody><tr><td>Продукты</td><td>Кофе зерновой</td><td class="num">+383%</td><td class="num">59,4%</td><td class="num">289 538</td></tr><tr><td>Продукты</td><td>Кофе растворимый</td><td class="num">+193%</td><td class="num">27,7%</td><td class="num">156 768</td></tr><tr><td>Продукты</td><td>Подарочные наборы</td><td class="num">+5 231%</td><td class="num">3,6%</td><td class="num">100 394</td></tr><tr><td>Продукты</td><td>Халва</td><td class="num">−11%</td><td class="num">3,0%</td><td class="num">143 846</td></tr><tr><td>Бытовая химия</td><td>Гели для стирки</td><td class="num">+10%</td><td class="num">30,7%</td><td class="num">94 998</td></tr><tr><td>Бытовая химия</td><td>Капсулы для стирки</td><td class="num">+224%</td><td class="num">22,1%</td><td class="num">190 138</td></tr><tr><td>Бытовая химия</td><td>Стиральные порошки</td><td class="num">+23%</td><td class="num">12,0%</td><td class="num">159 324</td></tr><tr><td>Бытовая химия</td><td>Кондиционеры для белья</td><td class="num">−23%</td><td class="num">11,4%</td><td class="num">94 288</td></tr><tr><td>Зоотовары</td><td>Корм сухой</td><td class="num">−83%</td><td class="num">90,8%</td><td class="num">471 156</td></tr><tr><td>Зоотовары</td><td>Наполнители для лотков</td><td class="num">+32%</td><td class="num">2,3%</td><td class="num">96 418</td></tr><tr><td>Зоотовары</td><td>Корм влажный</td><td class="num">+1%</td><td class="num">1,3%</td><td class="num">57 368</td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:16px"><table class="ptab stack rv"><thead><tr><th>Категория</th><th>Подкатегория</th><th>Рост за месяц</th><th>Доля в категории</th><th>Средняя цена, сум</th></tr></thead><tbody><tr><td data-l="Категория">Продукты</td><td data-l="Подкатегория">Кофе зерновой</td><td class="num" data-l="Рост за месяц">+383%</td><td class="num" data-l="Доля в категории">59,4%</td><td class="num" data-l="Средняя цена, сум">289 538</td></tr><tr><td data-l="Категория">Продукты</td><td data-l="Подкатегория">Кофе растворимый</td><td class="num" data-l="Рост за месяц">+193%</td><td class="num" data-l="Доля в категории">27,7%</td><td class="num" data-l="Средняя цена, сум">156 768</td></tr><tr><td data-l="Категория">Продукты</td><td data-l="Подкатегория">Подарочные наборы</td><td class="num" data-l="Рост за месяц">+5 231%</td><td class="num" data-l="Доля в категории">3,6%</td><td class="num" data-l="Средняя цена, сум">100 394</td></tr><tr><td data-l="Категория">Продукты</td><td data-l="Подкатегория">Халва</td><td class="num" data-l="Рост за месяц">−11%</td><td class="num" data-l="Доля в категории">3,0%</td><td class="num" data-l="Средняя цена, сум">143 846</td></tr><tr><td data-l="Категория">Бытовая химия</td><td data-l="Подкатегория">Гели для стирки</td><td class="num" data-l="Рост за месяц">+10%</td><td class="num" data-l="Доля в категории">30,7%</td><td class="num" data-l="Средняя цена, сум">94 998</td></tr><tr><td data-l="Категория">Бытовая химия</td><td data-l="Подкатегория">Капсулы для стирки</td><td class="num" data-l="Рост за месяц">+224%</td><td class="num" data-l="Доля в категории">22,1%</td><td class="num" data-l="Средняя цена, сум">190 138</td></tr><tr><td data-l="Категория">Бытовая химия</td><td data-l="Подкатегория">Стиральные порошки</td><td class="num" data-l="Рост за месяц">+23%</td><td class="num" data-l="Доля в категории">12,0%</td><td class="num" data-l="Средняя цена, сум">159 324</td></tr><tr><td data-l="Категория">Бытовая химия</td><td data-l="Подкатегория">Кондиционеры для белья</td><td class="num" data-l="Рост за месяц">−23%</td><td class="num" data-l="Доля в категории">11,4%</td><td class="num" data-l="Средняя цена, сум">94 288</td></tr><tr><td data-l="Категория">Зоотовары</td><td data-l="Подкатегория">Корм сухой</td><td class="num" data-l="Рост за месяц">−83%</td><td class="num" data-l="Доля в категории">90,8%</td><td class="num" data-l="Средняя цена, сум">471 156</td></tr><tr><td data-l="Категория">Зоотовары</td><td data-l="Подкатегория">Наполнители для лотков</td><td class="num" data-l="Рост за месяц">+32%</td><td class="num" data-l="Доля в категории">2,3%</td><td class="num" data-l="Средняя цена, сум">96 418</td></tr><tr><td data-l="Категория">Зоотовары</td><td data-l="Подкатегория">Корм влажный</td><td class="num" data-l="Рост за месяц">+1%</td><td class="num" data-l="Доля в категории">1,3%</td><td class="num" data-l="Средняя цена, сум">57 368</td></tr></tbody></table></div>
 <p class="note"><b>Пометка из выгрузки WB.</b> Аномальный рост или падение говорят о том, что в категории только появились товары или она опустела. Цены пересчитаны WB из рублей по курсу 142.</p>
 </div></section>
 
@@ -2416,14 +2616,14 @@ figure{position:relative}
 <section class="band"><div class="wrap">
 <h2>Риски и что с ними делаем</h2>
 <div class="scroll"><table class="ptab stack rv"><thead><tr><th>Риск</th><th>Что делаем</th></tr></thead><tbody>
-<tr><td>Тариф берут для перепродажи товаров</td><td>Не больше 5 штук одного KVI-товара в чеке и отчёт по необычно большим покупкам</td></tr>
-<tr><td>Скидки съедают маржу</td><td>Компенсация от поставщиков, нет кешбэка на товары подписки и цены по карте, ежемесячный разбор стоимости выгоды</td></tr>
-<tr><td>Хлеб по пятницам дорого обходится</td><td>Одна буханка в пятницу на подписку, а не на чек, и хлеб у пекарни-партнёра на условиях компенсации</td></tr>
-<tr><td>Не решено, кто и где будет разрабатывать</td><td>Сначала выбрать: своими силами или подрядчик. Начинать с простого: тариф как уровень клиента и цена по карте на кассе</td></tr>
-<tr><td>Пенсионеры не пользуются приложением</td><td>Оформление, оплата и продление на кассе, без смартфона</td></tr>
-<tr><td>Персональные данные из документов</td><td>Копии документов не храним, только отметку о проверке. Правила согласуем с юристом</td></tr>
-<tr><td>Налоги: НДС с подписки</td><td>Согласовать схему с бухгалтерией до запуска</td></tr>
-<tr><td>Конкуренты повторят идею</td><td>Запуститься первыми и показать результат уже в пилоте</td></tr>
+<tr><td data-l="Риск">Тариф берут для перепродажи товаров</td><td data-l="Что делаем">Не больше 5 штук одного KVI-товара в чеке и отчёт по необычно большим покупкам</td></tr>
+<tr><td data-l="Риск">Скидки съедают маржу</td><td data-l="Что делаем">Компенсация от поставщиков, нет кешбэка на товары подписки и цены по карте, ежемесячный разбор стоимости выгоды</td></tr>
+<tr><td data-l="Риск">Хлеб по пятницам дорого обходится</td><td data-l="Что делаем">Одна буханка в пятницу на подписку, а не на чек, и хлеб у пекарни-партнёра на условиях компенсации</td></tr>
+<tr><td data-l="Риск">Не решено, кто и где будет разрабатывать</td><td data-l="Что делаем">Сначала выбрать: своими силами или подрядчик. Начинать с простого: тариф как уровень клиента и цена по карте на кассе</td></tr>
+<tr><td data-l="Риск">Пенсионеры не пользуются приложением</td><td data-l="Что делаем">Оформление, оплата и продление на кассе, без смартфона</td></tr>
+<tr><td data-l="Риск">Персональные данные из документов</td><td data-l="Что делаем">Копии документов не храним, только отметку о проверке. Правила согласуем с юристом</td></tr>
+<tr><td data-l="Риск">Налоги: НДС с подписки</td><td data-l="Что делаем">Согласовать схему с бухгалтерией до запуска</td></tr>
+<tr><td data-l="Риск">Конкуренты повторят идею</td><td data-l="Что делаем">Запуститься первыми и показать результат уже в пилоте</td></tr>
 </tbody></table></div>
 </div></section>
 <section class="band"><div class="wrap"><p class="kick">Контакты партнёра</p><h2>С кем связаться</h2><p class="sub">Контакты со стороны партнёра, чтобы обращаться к нему напрямую.</p><div class="contact"><div class="card"><div class="who">Зафар Якубов, AbexLab</div><div class="role">возможный подрядчик: операционный директор Abex</div>Телефон: <a href="tel:+998330331533">+998 33 033 15 33</a><br>Почта: <a href="mailto:support@abexlab.uz">support@abexlab.uz</a><div class="src">Источник: КП AbexLab, 15.12.2026</div></div></div><p class="note">Это внутренняя идея MAKRO. Кто будет разрабатывать, ещё не решено.</p></div></section><div class="pfoot band"><div class="wrap"><a href="#">← Все проекты MAKRO 2027</a> · Цифры и условия взяты из материалов партнёра. Пометки показывают, что нужно уточнить.</div></div></div>
@@ -2665,16 +2865,18 @@ const CALM=(()=>{
  const n=PROJECTS.length,c=id=>COL[id]||['#393186','#fff','#393186',id];
  /* grouped overview */
  const MONO={metro:'M',pinbox:'PB',busoutdoor:'BO',adbus:'AD',daryo:'D',abexlab:'AL',uzum:'UB',payme:'P',alif:'A',ozon:'OZ',qaytim:'Q',tomra:'T',uzummarket:'UM',udevs:'U',wb:'WB',novera:'N',noor:'NR',loyalty:'M+'};
- const GR=[['Реклама и узнаваемость','Охват и имидж MAKRO в городе и на картах',['metro','busoutdoor','adbus','daryo','pinbox']],
+ const GR=[['CRM и цифровые сервисы','Основа для лояльности, кешбэка и акций: CRM, сайт и приложение',['abexlab','udevs']],
   ['Финтех и лояльность','Оплата, рассрочка и кешбэк для покупателей',['uzum','payme','alif','qaytim','tomra']],
   ['Маркетплейсы и онлайн-продажи','Новые каналы выручки за пределами магазинов',['ozon','wb','noor','uzummarket']],
-  ['Цифровые сервисы','Сайт, автоматизация и возврат покупателей',['abexlab','udevs']]];
+  ['Реклама и узнаваемость','Охват и имидж MAKRO в городе и на картах',['metro','busoutdoor','adbus','daryo','pinbox']]];
+ const QO=['abexlab','uzum','pinbox','payme','alif','noor','daryo','ozon','qaytim','tomra','uzummarket','udevs','wb','metro','busoutdoor','adbus','loyalty','novera'];
+ PROJECTS.sort((a,b)=>{const x=QO.indexOf(a.id),y=QO.indexOf(b.id);return (x<0?99:x)-(y<0?99:y)});
  const LVN={hi:['Высокая',3],md:['Средняя',2],lo:['Низкая',1]};
  const lvl=id=>{const e=document.querySelector('#'+id+' .ev-l');return e?(e.classList.contains('hi')?'hi':e.classList.contains('lo')?'lo':'md'):''};
  const stg=id=>{const e=document.querySelector('#'+id+' .ev');return e?e.dataset.stage:'0'};
  const SG={x:['Вне очереди',0],'1':['1 этап',1],'2':['2 этап',2],'3':['3 этап',3],'0':['Для информации',4],q:['Этап уточнить',3.5]};
  const byId=Object.fromEntries(PROJECTS.map(p=>[p.id,p]));
- const card=id=>{const p=byId[id];if(!p)return'';const [,,fc,short]=c(id),[st,k,fig,fl]=INFO[id]||['','wait','',''],L=lvl(id),[ln,lb]=LVN[L]||['',0],S=stg(id),sl=id==='uzum'?'1 этап · первым':SG[S][0];
+ const card=id=>{const p=byId[id];if(!p)return'';const [,,fc,short]=c(id),[st,k,fig,fl]=INFO[id]||['','wait','',''],L=lvl(id),[ln,lb]=LVN[L]||['',0],S=stg(id),sl=id==='abexlab'?'1 этап · первым':SG[S][0];
   return `<a class="pc" href="${hr(id)}" style="--c:${fc}"><div class="pc-top"><span class="pc-logo">${esc(MONO[id]||short[0])}</span><span class="pc-pt"><b>${esc(short)}</b>${p.partner&&p.partner!==short?`<small>${esc(p.partner)}</small>`:''}</span></div>
 <h3>${esc(p.title)}</h3><div class="pc-fig"><b>${esc(fig)}</b><span>${esc(fl)}</span></div>
 <div class="pc-foot"><div class="pc-fl"><span class="pc-sg sg-${S}" title="Очередь реализации">${esc(sl)}</span>${L?`<span class="pc-ev ev-${L}" title="Оценка важности для MAKRO"><i class="bars"><i${lb>=1?' class="on"':''}></i><i${lb>=2?' class="on"':''}></i><i${lb>=3?' class="on"':''}></i></i>${ln} важность</span>`:''}</div><span class="pc-st st-${k}">${esc(st)}</span></div></a>`};
@@ -2685,8 +2887,8 @@ const CALM=(()=>{
  document.getElementById('pgSum').innerHTML=`<p>Важность для MAKRO</p><div><span class="ev-hi"><b>${cnt.hi}</b>высокая</span><span class="ev-md"><b>${cnt.md}</b>средняя</span>${cnt.lo?`<span class="ev-lo"><b>${cnt.lo}</b>низкая</span>`:''}</div>`;
  /* implementation queue */
  const QD={'1':'Больше всего отдачи, начинаем с них','2':'Следом, после первого этапа','3':'Узнаваемость, в конце очереди'};
- const qcol=S=>{let ids=PROJECTS.map(p=>p.id).filter(id=>stg(id)===S&&!['loyalty','novera'].includes(id));if(S==='1')ids.sort((a,b)=>(a==='uzum'?-1:b==='uzum'?1:0));
-  return `<div class="q-col q-${S}"><div class="q-h"><b>${SG[S][0]}</b><span>${ids.length}</span></div><p>${QD[S]}</p><ol>${ids.map((id,i)=>`<li><a href="#${id}" style="--c:${c(id)[2]}"><i>${esc(MONO[id])}</i>${esc(c(id)[3])}${id==='uzum'?'<em>первым</em>':''}</a></li>`).join('')}</ol></div>`};
+ const qcol=S=>{let ids=PROJECTS.map(p=>p.id).filter(id=>stg(id)===S&&!['loyalty','novera'].includes(id));if(S==='1')ids.sort((a,b)=>QO.indexOf(a)-QO.indexOf(b));
+  return `<div class="q-col q-${S}"><div class="q-h"><b>${SG[S][0]}</b><span>${ids.length}</span></div><p>${QD[S]}</p><ol>${ids.map((id,i)=>`<li><a href="#${id}" style="--c:${c(id)[2]}"><i>${esc(MONO[id])}</i>${esc(c(id)[3])}${id==='abexlab'?'<em>первым</em>':''}</a></li>`).join('')}</ol></div>`};
  const qEl=document.createElement('section');qEl.className='pg-q';qEl.id='queue';
  qEl.innerHTML=`<div class="pg-qh"><h3>Очередь реализации</h3><p>Порядок запуска проектов с партнёрами: первыми идут те, что дают больше отдачи.</p></div><div class="q-grid">${['1','2','3'].map(qcol).join('')}</div>`;
  const gEl=document.getElementById('groups');gEl.parentNode.insertBefore(qEl,gEl);
@@ -2700,7 +2902,7 @@ const CALM=(()=>{
   v.insertAdjacentHTML('beforeend',`<nav class="pn" aria-label="Другие проекты">${m>2?`<a href="${hr(a.id)}" style="--g:${ga};--gf:${gfa};--c:${ca}"><small>← Предыдущий проект</small><b>${esc(a.title)}</b></a>`:''}<a class="nx2" href="${hr(b.id)}" style="--g:${gb};--gf:${gfb};--c:${cb}"><small>${m>2?'Следующий проект →':'Другая внутренняя идея →'}</small><b>${esc(b.title)}</b></a><a class="home2" href="${OWN.includes(p.id)?'#ideas':'#'}">${OWN.includes(p.id)?'Все внутренние идеи':'Все проекты на одном экране'}</a></nav>`)});
  function nav(id){
   list.querySelectorAll('a').forEach(a=>{if(a.dataset.v===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  const sec=id==='budget'?'b':(id==='ideas'||OWN.includes(id))?'i':'p';list.hidden=id==='budget'||id==='ideas'||OWN.includes(id);
+  const sec=id==='budget'?'b':(id==='ideas'||OWN.includes(id))?'i':'p';list.hidden=id==='budget'||id==='ideas'||OWN.includes(id);document.querySelector('.tn').classList.toggle('tn-home',!id);
   document.querySelectorAll('.tn-sec a[data-s]').forEach(a=>{if(a.dataset.s===sec)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   const cur=list.querySelector('[aria-current]');
   if(cur&&list.scrollTo)list.scrollTo({left:Math.max(0,cur.getBoundingClientRect().left-list.getBoundingClientRect().left+list.scrollLeft-list.clientWidth/2+cur.offsetWidth/2),behavior:'auto'});

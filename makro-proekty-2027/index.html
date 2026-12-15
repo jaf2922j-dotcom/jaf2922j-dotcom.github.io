@@ -832,6 +832,13 @@ html{scroll-padding-top:120px}
 .ly-ov i{display:inline-block;font-style:normal;font-size:max(11px,.95cqw);font-weight:700;background:#fff3c2;color:#7a5a00;border-radius:999px;padding:.15cqw .8cqw;margin-top:.4cqw}
 @media(min-width:601px){.ly-prices{display:none}.ly-hp{padding-bottom:0}}
 @media(max-width:600px){.ly-ov{display:none}}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:20px}
+.phones .aph{margin:0;display:flex;flex-direction:column;gap:12px}
+.phones img{width:100%;height:auto;display:block;border-radius:26px;border:6px solid #1b1b24;box-shadow:0 18px 40px rgba(20,16,60,.16);background:#fff}
+.phones figcaption b{display:block;font-size:15px;margin-bottom:4px}
+.phones figcaption span{display:block;font-size:13px;line-height:1.45;opacity:.75}
+@media(max-width:900px){.phones{grid-template-columns:repeat(2,1fr);gap:16px}}
+.phones figcaption{position:static;background:none;color:inherit;padding:0 4px;border-radius:0;font-size:14px}
 /* ===== GRID & CHROME in hero style ===== */
 #home{background:#16023f}
 .gl{background:#16023f;height:34px;display:grid;place-items:center;position:relative}
@@ -1427,7 +1434,7 @@ figure{position:relative}
 </div><div class="hpic rv">
 <div class="row"><span>Статус</span><b>Работаем</b></div>
 <div class="row"><span>Ведут</span><b>Карта, сайт и приложение</b></div>
-<div class="row"><span>Уже добавили</span><b>Геолокацию</b></div>
+<div class="row"><span>Уже добавили</span><b>Карту маркетов и маршрут</b></div>
 <div class="row"><span>КП по CRM</span><b>Ожидаем</b></div>
 </div></div></section>
 <section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="1"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l hi">Высокая важность для MAKRO</span><span class="ev-s s1">1 этап · в первую очередь</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>AbexLab уже ведёт карту лояльности и сайт и улучшает систему. Одна программа вместо нескольких вернёт контроль над CRM, кешбэком и компенсациями.</dd></div><div><dt>Главный риск или условие</dt><dd>Сейчас 14 млн сум за поддержку. Доплату за всю экосистему AbexLab посчитает в КП, его ждём.</dd></div></dl></div></div></section>
@@ -1458,6 +1465,22 @@ figure{position:relative}
 <div class="card rv"><h3>Стабильность и безопасность</h3><p>Подключили Firebase Crashlytics: сбои у пользователей видны и разбираются. Точные отчёты о сбоях на iPhone, укреплён вход, декларации доступа для проверки в App Store, автоматическое скачивание обновления на Android.</p></div>
 </div>
 <p class="sub" style="margin-top:12px">Статус по отчёту: версия 9.8.6 стабильна, переход на неё продолжается.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Приложение Makro, декабрь 2026</p><h2>Как это выглядит в приложении</h2>
+<p class="sub">Скриншоты из текущей версии. Покупатель видит маркеты рядом, строит маршрут в навигаторе или вызывает такси до маркета.</p>
+<div class="phones"><figure class="aph rv"><img src="img/abx-app-1.webp" srcset="img/abx-app-1.webp 1x, img/abx-app-1@2x.webp 2x" width="540" height="1043" loading="lazy" alt="Приложение Makro: Новогоднее оформление главного экрана"><figcaption><b>Новогоднее оформление главного экрана</b><span>Баланс и QR-код на скриншоте скрыты</span></figcaption></figure><figure class="aph rv"><img src="img/abx-app-2.webp" srcset="img/abx-app-2.webp 1x, img/abx-app-2@2x.webp 2x" width="540" height="1043" loading="lazy" alt="Приложение Makro: Карта маркетов рядом"><figcaption><b>Карта маркетов рядом</b><span>Адрес, часы работы и расстояние до каждого маркета, фильтр «Открыто сейчас»</span></figcaption></figure><figure class="aph rv"><img src="img/abx-app-3.webp" srcset="img/abx-app-3.webp 1x, img/abx-app-3@2x.webp 2x" width="540" height="1043" loading="lazy" alt="Приложение Makro: Маршрут до маркета"><figcaption><b>Маршрут до маркета</b><span>Яндекс Навигатор, Яндекс Карты, Яндекс Go для такси или Google Карты</span></figcaption></figure><figure class="aph rv"><img src="img/abx-app-4.webp" srcset="img/abx-app-4.webp 1x, img/abx-app-4@2x.webp 2x" width="540" height="1043" loading="lazy" alt="Приложение Makro: Опросы"><figcaption><b>Опросы</b><span>Готова внешняя часть, около 5% работы. Дальше обсуждаем</span></figcaption></figure></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Переговоры</p><h2>Что обсуждаем с AbexLab</h2>
+<div class="grid">
+<div class="card acc rv"><h3>Доработки</h3><p>AbexLab дорабатывает то, что текущая система лояльности не покрывает.</p></div>
+<div class="card acc rv"><h3>Фиксированная сумма</h3><p>Сумма за доработки будет фиксированной, размер обсуждаем.</p></div>
+<div class="card rv"><h3>Два варианта оплаты</h3><p>Оплата деньгами или бартер: вместо оплаты MAKRO делает рекламу AbexLab, и доработки обходятся без расходов деньгами.</p></div>
+<div class="card rv"><h3>Опросы</h3><p>Дальнейшая разработка опросов требует доплаты. Решение пока обсуждаем.</p></div>
+</div>
 </div></section>
 
 <section class="band"><div class="wrap">

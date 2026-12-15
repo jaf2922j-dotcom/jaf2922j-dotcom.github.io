@@ -688,6 +688,37 @@ html{scroll-padding-top:120px}
 .by-t u{display:block;text-decoration:none;font-size:13.5px;font-weight:600;color:#e30613;margin-top:2px}
 .by-note{margin:0;font-size:13px;opacity:.75}
 @media(max-width:600px){.by{gap:12px;padding-right:16px}.by-ph{width:58px;height:58px}.by-t b{font-size:15px}}
+/* ---- АСТОР ---- */
+#astor{--a:#1f6fd1;--a2:#241a5e;--a3:#e3191f;--on:#fff;--hbg:radial-gradient(560px 380px at 78% 45%,rgba(44,155,218,.45),transparent 70%),linear-gradient(135deg,#2a1f6e,#171046);--hf:Montserrat,Inter,sans-serif}
+#astor .wordmark{font:italic 900 52px/1 Montserrat,Inter,sans-serif;color:#fff;margin:0 0 16px;letter-spacing:-.01em;display:inline-block;padding-bottom:8px;background:linear-gradient(#e3191f,#e3191f) left bottom/100% 4px no-repeat}
+#astor .wordmark span{font:700 14px/1 Inter,sans-serif;font-style:normal;color:#8fd0f5;margin-left:10px;letter-spacing:.02em;vertical-align:middle}
+#astor .phero .back{background:rgba(255,255,255,.1);color:#fff}
+#astor .phero .kick{color:#8fd0f5}
+#astor .phero .hfacts div{background:rgba(44,155,218,.16);border:1px solid rgba(143,208,245,.4)}
+#astor .phero .hfacts b{color:#8fd0f5}
+#astor .status{background:light-dark(#eef1f7,#22263a);color:light-dark(#3b4262,#c9cee6);border:1px dashed light-dark(#a9b0cc,#4a5170)}
+#astor .card.acc{background:linear-gradient(135deg,#2c9bda,#1f4fb0)}
+#astor .tl div{border-top-color:#1f6fd1}
+#astor .contact a{color:#1f6fd1}
+#astor .as-ring{position:relative;width:min(380px,88%);aspect-ratio:1;margin:0 auto}
+#astor .as-o,#astor .as-m{position:absolute;border-radius:50%}
+#astor .as-o{inset:6%;background:radial-gradient(circle,rgba(143,208,245,.22),rgba(70,110,230,.32));border:1px solid rgba(143,208,245,.45);animation:asSpin 60s linear infinite}
+#astor .as-o::before{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px dashed rgba(143,208,245,.35)}
+#astor .as-m{inset:24%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+#astor .as-c{position:absolute;inset:34%;border-radius:50%;background:linear-gradient(135deg,#ffb07a,#ff8448);display:grid;place-content:center;text-align:center;color:#2a1f6e;box-shadow:0 14px 40px rgba(255,132,72,.35)}
+#astor .as-c b{font:900 clamp(22px,3vw,32px)/1 Montserrat,sans-serif}
+#astor .as-c span{font:700 12px/1.2 Inter,sans-serif;opacity:.8}
+#astor .as-ch{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);white-space:nowrap;background:#fff;color:#2a1f6e;font:800 12.5px/1 Inter,sans-serif;padding:8px 11px;border-radius:999px;box-shadow:0 8px 20px rgba(10,6,40,.35)}
+@keyframes asSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#astor .as-o{animation:none}}
+#astor .as-mod{display:flex;flex-direction:column}
+#astor .as-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+#astor .as-dep{font:700 12px/1 Inter,sans-serif;padding:6px 10px;border-radius:999px;background:light-dark(#e8f3fc,#16304a);color:light-dark(#145a91,#9ed4f7)}
+#astor .as-imp{font:700 12px/1 Inter,sans-serif;padding:6px 10px;border-radius:999px;background:#ffcc1a;color:#3a2a00}
+#astor .as-mod .ticks{margin:10px 0 0}
+#astor .as-cl{margin-top:auto!important;padding-top:12px;font-size:14px;color:var(--psoft)}
+#astor .as-cl b{color:var(--pink)}
+@media(max-width:700px){#astor .wordmark{font-size:40px}#astor .wordmark span{display:block;margin:8px 0 0}#astor .as-ch{font-size:11px;padding:6px 9px}}
 /* ================= LIVELY LAYER (soft 3D cards, warm surfaces) ================= */
 :root{--soft3d:0 1px 0 rgba(255,255,255,.65) inset,0 2px 4px rgba(26,17,80,.05),0 14px 30px -12px rgba(26,17,80,.22);--soft3dh:0 1px 0 rgba(255,255,255,.65) inset,0 4px 10px rgba(26,17,80,.07),0 26px 44px -16px rgba(26,17,80,.32)}
 
@@ -910,6 +941,9 @@ html{scroll-padding-top:120px}
 .pv .ly-cat-flow i{font-style:normal;opacity:.5;font-size:20px}
 .pv .ly-cat .note .src{display:block;margin-top:4px;opacity:.75}
 @media(max-width:820px){.pv .ly-cat-steps,.pv .ly-cat-why{grid-template-columns:minmax(0,1fr)}.pv .ly-cat-flow{flex-direction:column;align-items:stretch}.pv .ly-cat-flow span{flex:none}.pv .ly-cat-flow i{transform:rotate(90deg);align-self:center}}
+.pv .ly-cat-h{margin:24px 0 12px;font-size:clamp(18px,1.8vw,22px)}
+.pv .ly-cat-ph{grid-template-columns:repeat(2,minmax(0,230px));gap:22px}
+@media(max-width:700px){.pv .ly-cat-ph{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* ===== GRID & CHROME in hero style ===== */
 #home{background:#16023f}
 .gl{background:#16023f;height:34px;display:grid;place-items:center;position:relative}
@@ -1738,13 +1772,16 @@ figure{position:relative}
 <div class="card rv"><span class="n">2</span><h3>Акции этого маркета</h3><p>Только те акционные товары, которые реально есть в выбранном маркете.</p></div>
 <div class="card rv"><span class="n">3</span><h3>Весь ассортимент</h3><p>Обычные товары маркета, не только акции: цена, наличие и фото.</p></div>
 </div>
+<h3 class="ly-cat-h">Или наоборот: от товара к маркету</h3>
+<div class="flow rv"><div>Покупатель нажимает на товар</div><div>Видит, в каких маркетах он есть</div><div>Нажимает на нужный маркет</div><div>Открывается место маркета на карте, как сейчас</div></div>
 <div class="ly-cat-why">
 <div class="card rv"><h3>Почему это нужно</h3><ul class="ticks"><li>Акции включаются по всей сети, но в одном маркете товар есть, а в другом нет. Покупатель увидит это заранее, до поездки в магазин</li><li>Удобно: на сайте и в приложении видно, что есть в своём маркете</li><li>Больше людей будут заходить на сайт и в приложение</li></ul></div>
 <div class="card acc rv"><h3>Откуда данные</h3><p>Ассортимент, остатки, продажи, фото и цены уже регулярно уходят в Uzum и Яндекс, примерно раз в 15 минут. Те же данные нужно отдавать на сайт и в приложение, чтобы цены и наличие обновлялись так же часто.</p></div>
 </div>
 <p class="note"><b>Связь с картой лояльности.</b> Чтобы посмотреть ассортимент своего маркета, люди чаще будут открывать приложение с картой лояльности. Если позже запустят подписку по карте, её будет проще предложить этим покупателям.</p>
 <div class="ly-q rv"><b>Что уточнить:</b><span>как часто идёт выгрузка в Uzum и Яндекс</span><span>можно ли отдавать те же данные на сайт и в приложение</span><span>сроки и стоимость у AbexLab: в КП этой задачи нет</span></div>
-<p class="note"><b>Пример.</b> В России так работает приложение «Магнит»: в описании указаны «актуальный ассортимент, цены и наличие товаров» в магазинах сети, а не только акции. <span class="src">Источник: описание приложения «Магнит: акции и доставка» в App Store.</span></p>
+<p class="note"><b>Пример.</b> Так работает приложение «Магнит» в Узбекистане: каталог по разделам, цены в сумах, скидки на главном экране и отдельная вкладка «Магазины». В описании приложения в App Store указаны «актуальный ассортимент, цены и наличие товаров», а не только акции. <span class="src">Источник: экраны приложения «Магнит» в Узбекистане, 15 декабря 2026; описание «Магнит: акции и доставка» в App Store.</span></p>
+<div class="phones ly-cat-ph"><figure class="aph rv"><img src="img/ab-mg-home.jpg" width="480" height="931" loading="lazy" alt="Приложение «Магнит» в Узбекистане: главный экран со скидками и ценами в сумах"><figcaption><b>«Магнит»: главный экран</b><span>Самая большая скидка и подборки с ценами в сумах</span></figcaption></figure><figure class="aph rv"><img src="img/ab-mg-cat.jpg" width="480" height="931" loading="lazy" alt="Приложение «Магнит» в Узбекистане: каталог по разделам и вкладка «Магазины»"><figcaption><b>«Магнит»: каталог</b><span>Все товары по разделам, внизу вкладка «Магазины»</span></figcaption></figure></div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -1797,7 +1834,7 @@ figure{position:relative}
 <div><b>2. Договор</b><span>Договор или допсоглашение к действующему</span></div>
 <div><b>3. Старт за 3 дня</b><span>Контроль 24/7 и аудит серверов, без паузы в работе</span></div>
 </div>
-<div class="card rv" style="margin-top:18px"><h3>Что согласовать на созвоне</h3><ul class="ticks"><li>KPI работы CRM и карты лояльности, закрепить в договоре</li><li>Объём работ и доплату 7,9 млн сум в месяц сверх нынешних 14 млн</li><li>Часть оплаты бартером: MAKRO делает рекламу AbexLab</li><li>Компенсации в программе лояльности: в КП отдельно не описаны</li><li>Опросы в приложении: дальнейшая разработка за доплату</li><li>Каталог маркетов на сайте и в приложении: сроки и стоимость</li></ul></div>
+<div class="card rv" style="margin-top:18px"><h3>Что согласовать на созвоне</h3><ul class="ticks"><li>KPI работы CRM и карты лояльности, закрепить в договоре</li><li>Объём работ и доплату 7,9 млн сум в месяц сверх нынешних 14 млн</li><li>Часть оплаты бартером: MAKRO делает рекламу AbexLab</li><li>Компенсации в программе лояльности: в КП отдельно не описаны</li><li>Опросы в приложении: дальнейшая разработка за доплату</li><li>Каталог маркетов на сайте и в приложении (поиск от маркета и от товара): сроки и стоимость</li></ul></div>
 <p class="note"><b>Срок.</b> Цена держится, если подписать до 31 декабря 2026.</p>
 </div></section>
 <section class="band"><div class="wrap"><p class="kick">Контакты партнёра</p><h2>С кем связаться</h2><p class="sub">Контакты со стороны партнёра, чтобы обращаться к нему напрямую.</p><div class="contact"><div class="card"><div class="who">Зафар Якубов</div><div class="role">Операционный директор Abex, менеджер по MAKRO</div>Телефон: <a href="tel:+998330331533">+998 33 033 15 33</a><br>Почта: <a href="mailto:support@abexlab.uz">support@abexlab.uz</a><br>Сайт: <a href="https://abexlab.uz" target="_blank" rel="noopener">abexlab.uz</a><div class="src">Источник: КП AbexLab, 15.12.2026</div></div><div class="card"><div class="who">AbexLab</div><div class="role">Общие контакты агентства</div>Telegram: <a href="https://t.me/abexlab" target="_blank" rel="noopener">@abexlab</a><br>Почта: <a href="mailto:info@abexlab.com">info@abexlab.com</a><br>Сайт: <a href="https://abexlab.com/ru/" target="_blank" rel="noopener">abexlab.com</a><div class="src">Источник: сайт abexlab.com</div></div></div></div></section><div class="pfoot band"><div class="wrap"><a href="#">← Все проекты MAKRO 2027</a> · Цифры и условия взяты из материалов партнёра. Пометки показывают, что нужно уточнить.</div></div></div>
@@ -2531,6 +2568,74 @@ figure{position:relative}
 <p class="sub" style="margin-top:12px">«Вы продаёте — мы приводим клиентов и доставляем.»</p>
 </div></section>
 <section class="band"><div class="wrap"><p class="kick">Контакты партнёра</p><h2>С кем связаться</h2><p class="sub">Контакты со стороны партнёра, чтобы обращаться к нему напрямую.</p><div class="contact"><div class="card"><div class="who">Farux Ormanov</div><div class="role">Noor</div>Телефон: <a href="tel:+998935766633">+998 93 576 66 33</a><br>Telegram: <a href="https://t.me/Forest_man" target="_blank" rel="noopener">@Forest_man</a><br>Почта: <a href="mailto:Gorachus@gmail.com">Gorachus@gmail.com</a><div class="src">Источник: презентация Noor</div></div></div></div></section><div class="pfoot band"><div class="wrap"><a href="#">← Все проекты MAKRO 2027</a> · Цифры и условия взяты из материалов партнёра. Пометки показывают, что нужно уточнить.</div></div></div>
+<!-- ============ ASTOR ============ -->
+<div id="astor" class="pv" hidden>
+<section class="band phero"><div class="wrap"><div>
+<div class="pv-top"><a class="back" href="#">← Все проекты MAKRO 2027</a><a class="back pdl" href="files/p/MAKRO-2027-ASTOR.pdf" target="_blank" rel="noopener">Скачать PDF <span aria-hidden="true">↓</span></a></div>
+<p class="wordmark">АСТОР <span>Retail Suite.Global</span></p>
+<p class="kick">Для информации · по отделам</p>
+<h1>Готовые системы для ритейла: кому из отделов интересно</h1>
+<p class="lead">АСТОР делает платформу для торговых сетей: лояльность, аналитика покупателей, выкладка, автозаказ, склад и ERP. MAKRO уже работал с их системой лояльности RS Loyalty. Здесь их решения разложены по отделам: если отделу интересно, он может начать разговор с АСТОР.</p>
+<div class="hfacts rv"><div><b>750+</b><span>проектов в торговых сетях</span></div><div><b>с 2000</b><span>года в ритейле и логистике</span></div><div><b>180</b><span>специалистов в команде</span></div></div>
+</div><div class="hpic rv"><div class="as-ring" aria-hidden="true">
+<div class="as-o"></div><div class="as-m"></div>
+<div class="as-c"><b>ERP</b><span>основа</span></div>
+<span class="as-ch" style="--x:50%;--y:4%">Big Data &amp; AI</span>
+<span class="as-ch" style="--x:88%;--y:26%">Loyalty &amp; CRM</span>
+<span class="as-ch" style="--x:92%;--y:66%">Planning</span>
+<span class="as-ch" style="--x:58%;--y:95%">SCM</span>
+<span class="as-ch" style="--x:14%;--y:82%">WMS · TMS</span>
+<span class="as-ch" style="--x:9%;--y:38%">Shelfspace</span>
+</div></div></div></section>
+<section class="band ev-band"><div class="wrap"><div class="ev rv" data-stage="0"><div class="ev-h"><span class="ev-k">Оценка</span><span class="ev-l md">Средняя важность для MAKRO</span><span class="ev-s s0">Для информации</span></div><dl><div><dt>Что даёт MAKRO</dt><dd>Готовые системы для разных отделов: лояльность и CRM, аналитика покупателей, выкладка, автозаказ, склад и ERP. Можно взять один модуль для одного отдела. MAKRO уже работал с их RS Loyalty.</dd></div><div><dt>Главный риск или условие</dt><dd>Для информации, в очередь 2027 не входит. Карту лояльности, сайт и приложение ведёт AbexLab, модули лояльности с ними пересекаются. Цены на сайте в рублях, для Узбекистана нужно КП.</dd></div></dl></div></div></section>
+
+<section class="band"><div class="wrap">
+<span class="status">Для информации, не в очереди проектов 2027</span>
+<p class="kick">Кто такие АСТОР</p><h2>Платформа Retail Suite.Global</h2>
+<p class="sub">Одна платформа из модулей: каждый модуль можно взять отдельно, а в основе лежит их ERP. Подходит продуктовым сетям любого размера, по словам АСТОР выдерживает нагрузку тысяч магазинов.</p>
+<div class="big rv">
+<div><b>750+</b><span>проектов в торговых сетях</span></div>
+<div><b>180</b><span>специалистов, международная команда</span></div>
+<div><b>1–2 мес.</b><span>внедрение системы лояльности, по сайту АСТОР</span></div>
+<div><b>2 мес.</b><span>внедрение автозаказа SCM, по словам АСТОР</span></div>
+</div>
+<div class="grid two" style="margin-top:16px">
+<div class="card acc rv"><h3>Уже знакомы с MAKRO</h3><p>MAKRO раньше работал с их системой лояльности RS Loyalty. Логотип makro supermarket есть на слайде клиентов АСТОР.</p></div>
+<div class="card rv"><h3>Есть клиент в Узбекистане</h3><p>Систему лояльности АСТОР использует M.Cosmetic, подразделение сети «Магнит» в Узбекистане. Среди других клиентов: Magnum и Anvar в Казахстане, SPAR, Globus и «Народный» в Киргизии.</p></div>
+</div>
+<p class="note"><b>Важно.</b> Карту лояльности, сайт и приложение MAKRO сейчас ведёт AbexLab, и в очереди 2027 они идут первыми. Модули лояльности АСТОР здесь для сравнения и идей, а не на замену.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">По отделам</p><h2>Кому что может быть интересно</h2>
+<p class="sub">Все решения АСТОР отмечены средней важностью. Начинать можно с одного модуля для одного отдела.</p>
+<div class="scroll"><table class="ptab stack rv"><thead><tr><th>Отдел</th><th>Решение АСТОР</th><th>С чего можно начать</th></tr></thead><tbody><tr><td data-l="Отдел">Маркетинг и CRM</td><td data-l="Решение АСТОР">Loyalty &amp; CRM, модуль персонализации</td><td data-l="С чего можно начать">Посмотреть механики «Избранный товар» и колесо от поставщика</td></tr><tr><td data-l="Отдел">Маркетинг, аналитика покупателей</td><td data-l="Решение АСТОР">Loyalty Analytics BigData &amp; AI</td><td data-l="С чего можно начать">Демо прогноза оттока и персональных предложений</td></tr><tr><td data-l="Отдел">Категорийный менеджмент</td><td data-l="Решение АСТОР">Planning, Shelfspace, i-Vision</td><td data-l="С чего можно начать">Пилот планограмм на одной категории</td></tr><tr><td data-l="Отдел">Автозаказ и закупки</td><td data-l="Решение АСТОР">SCM</td><td data-l="С чего можно начать">Сравнить с текущим автозаказом MAKRO</td></tr><tr><td data-l="Отдел">Онлайн-продажи</td><td data-l="Решение АСТОР">Омниканальность и OMS</td><td data-l="С чего можно начать">Единые цены и остатки для сайта и маркетплейсов</td></tr><tr><td data-l="Отдел">Логистика и склад</td><td data-l="Решение АСТОР">WMS и TMS</td><td data-l="С чего можно начать">Демо для распределительного центра</td></tr><tr><td data-l="Отдел">IT и финансы</td><td data-l="Решение АСТОР">RS.Global ERP, Advanced Store</td><td data-l="С чего можно начать">Только для информации: это замена учётной системы</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Лояльность и покупатели</p><h2>Для маркетинга и CRM</h2>
+<div class="grid two">
+<div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Маркетинг и CRM</span><span class="as-imp">Средняя важность</span></div><h3>Loyalty &amp; CRM: модуль персонализации</h3><p>Новый модуль системы лояльности. Две механики в одном: игра для импульсных покупок и «избранные товары» для регулярных визитов.</p><ul class="ticks"><li>«Избранный товар»: покупатель сам выбирает товар из своих покупок и получает на него повышенный кешбэк на срок, например 20%</li><li>Колесо фортуны, квесты, выбор подарка, предложения «только сегодня»</li><li>Колесо от поставщика: бренд оплачивает призы, программа зарабатывает на поставщиках</li><li>Push в приложении без оплаты за каждое сообщение</li></ul><p class="as-cl"><b>По словам АСТОР:</b> от 20% рост частоты покупок и от 15% рост оборота лояльных покупателей.</p></div><div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Маркетинг, аналитика</span><span class="as-imp">Средняя важность</span></div><h3>Loyalty Analytics BigData &amp; AI</h3><p>Аналитика покупателей поверх системы лояльности: кто может уйти, что предложить каждому и как работают акции.</p><ul class="ticks"><li>Прогноз оттока: кто из покупателей может перестать приходить</li><li>Персональные товарные предложения по корзинам похожих покупателей</li><li>Товарные пары «кто купил X, купил и Y» и RFM-сегменты</li><li>Конструктор отчётов и дашбордов с AI-помощником, без программистов</li></ul><p class="as-cl"><b>По словам АСТОР:</b> в их примере на 150 000 покупателей прогноз оттока удерживает 3 000 клиентов в месяц. Это пример АСТОР, а не расчёт для MAKRO.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Ассортимент и полка</p><h2>Для категорийного менеджмента</h2>
+<div class="grid two">
+<div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Категорийный менеджмент</span><span class="as-imp">Средняя важность</span></div><h3>Shelfspace и i-Vision: выкладка</h3><p>Планограммы для каждого магазина и контроль полки по фото. Магазин получает задание в приложении и отправляет фотоотчёт.</p><ul class="ticks"><li>Автовыкладка с учётом габаритов, оборудования и ABC-классов</li><li>Промо-планограммы: магазин получает срок и выкладывает акцию с POS-материалами</li><li>Нейросеть сравнивает фото полки с планограммой и находит пустые места</li><li>Горячие и холодные зоны зала, выручка на метр полки</li></ul><p class="as-cl"><b>По словам АСТОР:</b> рост среднего чека на 5–15% в сравнении с контрольными магазинами. SPAR сократил трудозатраты на выкладку во всех 500 магазинах.</p></div><div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Категорийный менеджмент</span><span class="as-imp">Средняя важность</span></div><h3>Planning: управление ассортиментом</h3><p>Система категорийного менеджмента: роли категорий, кластеры магазинов и подбор ассортимента на данных.</p><ul class="ticks"><li>Кластеры магазинов по категориям с помощью машинного обучения</li><li>Планирование и оптимизация ассортимента</li><li>Меньше излишков, дефицита и списаний</li></ul></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<p class="kick">Запасы, онлайн и склад</p><h2>Для автозаказа, онлайн-продаж и логистики</h2>
+<div class="grid">
+<div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Автозаказ и закупки</span><span class="as-imp">Средняя важность</span></div><h3>SCM: больше, чем автозаказ</h3><p>Каждый день сам прогнозирует спрос с учётом сезона, промо и сроков годности и готовит заказы.</p><ul class="ticks"><li>До 100% заказов без участия менеджера, по словам АСТОР</li><li>Работает как сервис, без своего оборудования</li><li>Внедрение за 2 месяца</li></ul></div><div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Онлайн-продажи</span><span class="as-imp">Средняя важность</span></div><h3>Омниканальность и OMS</h3><p>Единые цены и остатки для онлайна и магазинов, заказы в одном окне.</p><ul class="ticks"><li>Подходит и для интернет-магазина, и для дарксторов</li><li>Курьер, самовывоз и другие способы получения</li></ul></div><div class="card as-mod rv"><div class="as-tags"><span class="as-dep">Логистика и склад</span><span class="as-imp">Средняя важность</span></div><h3>WMS и TMS</h3><p>Склад: приёмка, хранение, отгрузка, задачи сотрудникам. Доставка: маршруты, отслеживание машин, оповещение магазина.</p><ul class="ticks"><li>Pick-by-line и кросс-докинг на складе</li><li>Заказ под размер машины и лучший маршрут</li></ul></div><div class="card as-mod rv"><div class="as-tags"><span class="as-dep">IT и финансы</span><span class="as-imp">Средняя важность</span></div><h3>RS.Global ERP и Advanced Store</h3><p>Учётная система для всей сети: товародвижение, цены и промо, запасы, поставщики, финансы.</p><ul class="ticks"><li>Advanced Store: задачи магазинам, фотофиксация, контроль ценников</li><li>Только для информации: это замена учётной системы</li></ul><p class="as-cl"><b>По словам АСТОР:</b> Advanced Store сокращает списания до 15%.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<h2>Если отделу интересно</h2>
+<div class="tl rv"><div><b>01</b><span>Отдел пишет АСТОР, контакт ниже</span></div><div><b>02</b><span>Демо модуля на данных MAKRO</span></div><div><b>03</b><span>КП в сумах и пилот на нескольких маркетах</span></div></div>
+<div class="ly-q rv" style="margin-top:16px"><b>Что уточнить:</b><span>цены для Узбекистана: на сайте АСТОР лицензия лояльности от 1 500 000 ₽, услуги от 4 000 ₽ в час без НДС</span><span>поддержка в Узбекистане и на каком языке</span><span>как модули стыкуются с системами MAKRO и с тем, что ведёт AbexLab</span></div>
+</div></section>
+<section class="band"><div class="wrap"><p class="kick">Контакты партнёра</p><h2>С кем связаться</h2><p class="sub">Контакты со стороны партнёра, чтобы обращаться к нему напрямую.</p><div class="contact"><div class="card"><div class="who">Виктория Кротова</div><div class="role">Менеджер по работе с клиентами, АСТОР</div>Телефон: <a href="tel:+79032267930">+7 903 226-79-30</a><br>Почта: <a href="mailto:victoria.krotova@astorsoft.ru">victoria.krotova@astorsoft.ru</a><div class="src">Источник: презентация «Решения АСТОР»</div></div><div class="card"><div class="who">Офис АСТОР, Москва</div><div class="role">Общий номер; добавочный Виктории Кротовой 5999</div>Телефон: <a href="tel:+74953630660">+7 495 363-06-60</a><br>Почта: <a href="mailto:info@astorsoft.ru">info@astorsoft.ru</a><br>Сайт: <a href="https://astorsoft.ru/products/loyalty-crm/" target="_blank" rel="noopener">astorsoft.ru</a><div class="src">Источник: презентация и сайт АСТОР</div></div></div></div></section><div class="pfoot band"><div class="wrap"><a href="#">← Все проекты MAKRO 2027</a> · Цифры и условия взяты из материалов партнёра. Пометки показывают, что нужно уточнить.</div></div></div>
 <!-- ============ LOYALTY ============ -->
 <div id="loyalty" class="pv" hidden>
 <section class="band phero"><div class="wrap"><div>
@@ -2698,6 +2803,8 @@ const PROJECTS=[
   what:'500 товаров первой очереди, запуск в 4 волны; позже — идея экспорта колы в Россию',cost:'Фиксированная комиссия с хранением и логистикой обещана, ставку уточнить',chips:['500 товаров','4 волны','экспорт в РФ']},
  {id:'noor',title:'Онлайн-продажи через Noor Eats & Market',partner:'Noor (NOOR TECH)',img:'',phbg:'linear-gradient(135deg,#ff7a1f,#f05a00)',badge:'noor',bbg:'#1e1814',bfg:'#ff7a1f',big:'noor',
   what:'Каталог MAKRO в приложении Noor Market и доставка курьерами Noor',cost:'Доставка 2 300 или 2 600 сум/км, вызов 15 000 сум; комиссия договорная',chips:['300+ партнёров','316 372 доставок','30 мин'],priced:1},
+ {id:'astor',title:'Решения АСТОР для отделов',partner:'АСТОР (Retail Suite.Global)',info:1,img:'',phbg:'linear-gradient(135deg,#2c9bda,#241a5e)',badge:'АСТОР',bbg:'#fff',bfg:'#1f6fd1',big:'АСТОР',
+  what:'Готовые системы для ритейла по отделам: лояльность и CRM, аналитика, выкладка, автозаказ, ERP. Для информации',cost:'Лицензия лояльности от 1,5 млн ₽ по сайту АСТОР, в сумах уточнить',chips:['750+ проектов','с 2000 года','для информации']},
  {id:'loyalty',title:'Карта лояльности Makro: подписка Makro Plus',partner:'Внутренняя идея MAKRO · исследование',own:1,img:'img/loy-cards-premium.jpg',fit:1,phbg:'#ece7e4',badge:'Makro Plus',bbg:'#1a1150',bfg:'#ffcc00',
   what:'Гибрид на одной карте: кешбэк 1/2/3%, цена по карте и подписка Makro Plus с тарифами «Для своих», «Студент» и «Пенсионер»',cost:'Подписка 50 000 сум, около 30 000 и около 20 000 сум в месяц (ориентир); доработка около 30 млн сум (допущение)',chips:['исследование и идея','3 тарифа','разработчик не выбран']},
  {id:'novera',title:'NOVERA: табак и алкоголь 24/7',partner:'Собственный бренд группы (Makro yangi zamon)',own:1,img:'',phbg:'linear-gradient(135deg,#34373b,#1e2023)',badge:'NOVERA',bbg:'#c9a45c',bfg:'#26282b',big:'N',
@@ -2879,6 +2986,7 @@ const CALM=(()=>{
   qaytim:['linear-gradient(135deg,#ff8a2a,#e85d00)','#fff','#e06a00','Qaytim'],tomra:['linear-gradient(135deg,#1fb5cf,#0b2f5c)','#fff','#0a7f9e','TOMRA'],uzummarket:['linear-gradient(135deg,#7000ff,#2e0080)','#fff','#7000ff','Uzum Market'],
   udevs:['linear-gradient(135deg,#1f5bff,#0a2a99)','#fff','#1f5bff','Udevs'],wb:['linear-gradient(135deg,#cb11ab,#481173)','#fff','#a11bb0','Wildberries'],
   novera:['linear-gradient(135deg,#3a3d42,#1e2023)','#e7c98a','#a8822f','NOVERA'],noor:['linear-gradient(135deg,#ff7a1f,#d94e00)','#fff','#e05500','Noor'],
+  astor:['linear-gradient(135deg,#2c9bda,#241a5e)','#fff','#1f6fd1','АСТОР'],
   loyalty:['linear-gradient(120deg,#1f3fbf 0%,#1b7a43 62%,#d6a800 100%)','#fff','#1f3fbf','Карта лояльности']};
  const INFO={metro:['КП получено','ok','36','станций метро'],pinbox:['КП получено','ok','53','локации на картах'],
   busoutdoor:['КП получено','ok','от 2,04 млн','сум в месяц за автобус'],adbus:['Нужно КП','wait','1 130','автобусов с экранами'],
@@ -2888,16 +2996,18 @@ const CALM=(()=>{
   qaytim:['Ставку уточнить','wait','34','партнёра в сети'],tomra:['Ждём КП','wait','100 сум','баллов за бутылку или банку'],uzummarket:['На паузе','pause','ПВЗ','на субаренде в магазинах'],
   udevs:['Нужно КП','wait','+2–5%','к обороту, по словам Udevs'],wb:['Проект начат','wait','500','товаров первой очереди'],
   novera:['Открыть сайт пилота ↗','ok','5+1','маркетов в пилоте'],noor:['Комиссию обсудить','wait','300+','партнёров Noor в Ташкенте'],
+  astor:['Для информации','wait','750+','проектов в торговых сетях'],
   loyalty:['Идея на обсуждение','wait','3','тарифа на одной карте']};
  const EXT={novera:'https://jd-pilot.netlify.app'},hr=id=>EXT[id]?EXT[id]+'" target="_blank" rel="noopener':'#'+id;
  const n=PROJECTS.length,c=id=>COL[id]||['#393186','#fff','#393186',id];
  /* grouped overview */
- const MONO={metro:'M',pinbox:'PB',busoutdoor:'BO',adbus:'AD',daryo:'D',abexlab:'AL',uzum:'UB',payme:'P',alif:'A',ozon:'OZ',qaytim:'Q',tomra:'T',uzummarket:'UM',udevs:'U',wb:'WB',novera:'N',noor:'NR',loyalty:'M+'};
+ const MONO={metro:'M',pinbox:'PB',busoutdoor:'BO',adbus:'AD',daryo:'D',abexlab:'AL',uzum:'UB',payme:'P',alif:'A',ozon:'OZ',qaytim:'Q',tomra:'T',uzummarket:'UM',udevs:'U',wb:'WB',novera:'N',noor:'NR',astor:'АС',loyalty:'M+'};
  const GR=[['CRM и цифровые сервисы','Основа для лояльности, кешбэка и акций: CRM, сайт и приложение',['abexlab','udevs']],
   ['Финтех и лояльность','Оплата, рассрочка и кешбэк для покупателей',['uzum','payme','alif','qaytim','tomra']],
   ['Маркетплейсы и онлайн-продажи','Новые каналы выручки за пределами магазинов',['ozon','wb','noor','uzummarket']],
-  ['Реклама и узнаваемость','Охват и имидж MAKRO в городе и на картах',['metro','busoutdoor','adbus','daryo','pinbox']]];
- const QO=['abexlab','uzum','pinbox','payme','alif','noor','daryo','ozon','qaytim','tomra','uzummarket','udevs','wb','metro','busoutdoor','adbus','loyalty','novera'];
+  ['Реклама и узнаваемость','Охват и имидж MAKRO в городе и на картах',['metro','busoutdoor','adbus','daryo','pinbox']],
+  ['Для информации по отделам','Готовые системы для ритейла: отдел может начать, если ему интересно',['astor']]];
+ const QO=['abexlab','uzum','pinbox','payme','alif','noor','daryo','ozon','qaytim','tomra','uzummarket','udevs','wb','metro','busoutdoor','adbus','astor','loyalty','novera'];
  PROJECTS.sort((a,b)=>{const x=QO.indexOf(a.id),y=QO.indexOf(b.id);return (x<0?99:x)-(y<0?99:y)});
  const LVN={hi:['Высокая',3],md:['Средняя',2],lo:['Низкая',1]};
  const lvl=id=>{const e=document.querySelector('#'+id+' .ev-l');return e?(e.classList.contains('hi')?'hi':e.classList.contains('lo')?'lo':'md'):''};
@@ -2911,7 +3021,7 @@ const CALM=(()=>{
  const order={hi:0,md:1,lo:2};
  document.getElementById('groups').innerHTML=GR.map(([t,d,ids],gi)=>{ids=ids.slice().sort((a,b)=>(SG[stg(a)][1]-SG[stg(b)][1])||((order[lvl(a)]??3)-(order[lvl(b)]??3)));
   return `<section class="pg-g"><div class="pg-gh"><span class="pg-gn">0${gi+1}</span><div><h3>${t}</h3><p>${d}</p></div><span class="pg-gc">${ids.length} ${ids.length===1?'проект':ids.length<5?'проекта':'проектов'}</span></div><div class="pg-cards">${ids.map(card).join('')}</div></section>`}).join('');
- const OWN=['loyalty','novera'];const cnt={hi:0,md:0,lo:0};PROJECTS.filter(p=>!OWN.includes(p.id)).forEach(p=>{const L=lvl(p.id);if(L)cnt[L]++});
+ const OWN=['loyalty','novera'];const cnt={hi:0,md:0,lo:0};PROJECTS.filter(p=>!OWN.includes(p.id)&&!p.info).forEach(p=>{const L=lvl(p.id);if(L)cnt[L]++});
  document.getElementById('pgSum').innerHTML=`<p>Важность для MAKRO</p><div><span class="ev-hi"><b>${cnt.hi}</b>высокая</span><span class="ev-md"><b>${cnt.md}</b>средняя</span>${cnt.lo?`<span class="ev-lo"><b>${cnt.lo}</b>низкая</span>`:''}</div>`;
  /* implementation queue */
  const QD={'1':'Больше всего отдачи, начинаем с них','2':'Следом, после первого этапа','3':'Узнаваемость, в конце очереди'};
@@ -2942,7 +3052,7 @@ const CALM=(()=>{
 const LIVE=(()=>{
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const pl=(n,a,b,c)=>{const m=n%10,h=n%100;return m===1&&h!==11?a:m>=2&&m<=4&&(h<12||h>14)?b:c};
- const PP=PROJECTS.filter(p=>!p.own),nP=PP.length,n1=PP.filter(p=>{const e=document.querySelector('#'+p.id+' .ev');return e&&e.dataset.stage==='1'}).length,nK=PP.filter(p=>p.priced).length;
+ const PP=PROJECTS.filter(p=>!p.own&&!p.info),nP=PP.length,n1=PP.filter(p=>{const e=document.querySelector('#'+p.id+' .ev');return e&&e.dataset.stage==='1'}).length,nK=PP.filter(p=>p.priced).length;
  const st=document.getElementById('hxStats');
  if(st)st.innerHTML=[[nP,pl(nP,'проект','проекта','проектов')],[n1,'в первом этапе'],[nK,'КП с ценами или комиссиями']].map(([n,t])=>`<div><b data-n="${n}">${n}</b><span>${t}</span></div>`).join('');
  function countTo(el,to,suf,dur){if(RM){return}const t0=performance.now(),fmt=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
@@ -2962,7 +3072,7 @@ const LIVE=(()=>{
  return {open};
 })();
 
-const VIEWS=['metro','pinbox','busoutdoor','adbus','daryo','abexlab','uzum','payme','alif','ozon','qaytim','tomra','uzummarket','udevs','wb','noor','loyalty','budget','ideas'];
+const VIEWS=['metro','pinbox','busoutdoor','adbus','daryo','abexlab','uzum','payme','alif','ozon','qaytim','tomra','uzummarket','udevs','wb','noor','astor','loyalty','budget','ideas'];
 function route(){
  const h=location.hash.slice(1),id=VIEWS.includes(h)?h:'';
  document.getElementById('home').hidden=!!id;

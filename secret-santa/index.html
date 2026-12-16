@@ -117,16 +117,17 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(243
 /* ---------- планшеты и телефоны: фото сверху, текст ниже ---------- */
 @media (max-width:900px),(max-aspect-ratio:1/1){
   body{overflow:auto;height:auto}
-  .bg{position:absolute;height:min(62vh,560px);bottom:auto}
-  .photo{object-position:30% 62%}
-  .shade{background:linear-gradient(180deg,rgba(4,14,32,.4) 0,rgba(4,14,32,0) 25%,rgba(4,14,32,0) 70%,rgba(7,24,56,.95) 100%)}
+  .bg{position:absolute;height:calc(100vw * 941 / 1672);bottom:auto}
+  .photo{object-position:50% 50%}
+  .shade{background:linear-gradient(180deg,rgba(4,14,32,.35) 0,rgba(4,14,32,0) 22%,rgba(4,14,32,0) 85%,rgba(7,24,56,.6) 100%)}
   .corner{position:absolute}
-  .panel{position:relative;width:100%;min-width:0;margin-top:calc(min(62vh,560px) - 36px);border-left:0;border-top:1px solid rgba(255,255,255,.16);
+  .panel{position:relative;width:100%;min-width:0;margin-top:calc(100vw * 941 / 1672 - 4px);border-left:0;border-top:1px solid rgba(255,255,255,.16);
     border-radius:28px 28px 0 0;overflow:visible;box-shadow:0 -30px 70px rgba(0,8,24,.45)}
   .inner{max-width:680px;margin:0 auto}
 }
 @media (max-width:480px){
-  body{font-size:15px}.inner{padding:30px 20px 46px}
+  body{font-size:15px}
+  .corner{left:10px;right:10px;top:8px;gap:8px;justify-content:space-between}.logo{padding:5px 9px;border-radius:9px}.logo img{height:20px}.snow-btn{padding:5px 10px;font-size:11px}.inner{padding:30px 20px 46px}
   .it{grid-template-columns:38px 1fr;gap:10px}.it .e{width:38px;height:38px;font-size:17px}.tl::before{left:18px}
   .it .c{padding:11px 13px}
 }

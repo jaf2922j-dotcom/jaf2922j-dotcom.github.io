@@ -88,7 +88,7 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(243
 .amount small{display:block;font-size:13px;color:#dfe9f0}
 .amount b{display:block;font:400 clamp(30px,2.6vw,40px)/1.1 Lora,Georgia,serif;color:var(--gold-2)}
 .amount b span{font-size:.55em;color:var(--gold)}
-.amount b{font-size:clamp(26px,2.2vw,34px)}.amount b em{font-style:normal;white-space:nowrap}
+.amount b{font-size:clamp(26px,2.2vw,34px)}.amount small.more{margin-top:4px;color:#f3e3bd;font-style:italic}.amount b em{font-style:normal;white-space:nowrap}
 .req{margin:20px 0 14px;padding:16px 18px;border-left:3px solid var(--gold);background:rgba(243,207,134,.08);border-radius:0 14px 14px 0;color:#fff}
 .req b{color:var(--gold-2)}
 .quote{font:italic 400 17.5px/1.6 Lora,Georgia,serif;color:#e9eff5}
@@ -112,6 +112,7 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(243
 .tips b{color:#fff}
 @media (max-width:560px){.card-wrap{grid-template-columns:1fr}.tree{max-width:280px;margin:0 auto}}
 
+.heart{display:grid;grid-template-columns:30px 1fr;gap:12px;margin:18px 0 4px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(243,207,134,.3)}.heart>span{font-size:22px;line-height:1.3}.heart p{margin:0;color:#e3ecf4}.heart b{color:var(--gold-2)}
 /* появление */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -191,13 +192,14 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(243
       <ul class="tips">
         <li><i>1</i><span><b>Имя.</b> Напишите своё имя так, как к вам обращаются коллеги.</span></li>
         <li><i>2</i><span><b>Фамилия.</b> Укажите фамилию полностью, чтобы подарок попал именно к вам.</span></li>
-        <li><i>3</i><span><b>Пожелания.</b> Напишите своими словами, что вас порадует. Лучше несколько вариантов стоимостью от 150&nbsp;000 до 500&nbsp;000&nbsp;сум.</span></li>
+        <li><i>3</i><span><b>Пожелания.</b> Напишите своими словами, что вас порадует. Лучше несколько вариантов, желательно от 150&nbsp;000 до 500&nbsp;000&nbsp;сум.</span></li>
       </ul>
     </div>
 
     <h2 class="rv">💝 О подарках и пожеланиях</h2>
-    <div class="amount rv"><div class="ic" aria-hidden="true">🎁</div><div><small>Стоимость подарка составляет</small><b><span>от</span> <em>150&nbsp;000</em> <span>до</span> <em>500&nbsp;000</em>&nbsp;<span>сум</span></b></div></div>
+    <div class="amount rv"><div class="ic" aria-hidden="true">🎁</div><div><small>Желательная стоимость подарка</small><b><span>от</span> <em>150&nbsp;000</em> <span>до</span> <em>500&nbsp;000</em>&nbsp;<span>сум</span></b><small class="more">Если захочется порадовать коллегу щедрее, будем только рады 🙂</small></div></div>
     <p class="rv">При заполнении карточек просим учитывать установленный бюджет и с пониманием относиться к возможностям друг друга. Будет замечательно, если вы укажете несколько вариантов пожеланий, чтобы вашему Тайному Санте было легче подобрать подарок, который действительно вас порадует.</p>
+    <div class="heart rv"><span aria-hidden="true">💛</span><p><b>Главное в Тайном Санте не цена, а внимание.</b> Подарки неизбежно будут разными: кто-то выберет что-то дороже, кто-то скромнее, и это совершенно нормально. Каждый дарит от души и по своим возможностям. Поэтому просим не сравнивать и не огорчаться: ценность подарка в заботе и тепле, с которыми его выбирали для вас.</p></div>
     <p class="req rv">И небольшая, но очень важная просьба от организаторов — <b>подойдите к выбору и оформлению подарка с душой.</b></p>
     <p class="rv">Мы проводим на работе значительную часть нашей жизни. Со многими коллегами мы работаем бок о бок уже не первый год, вместе преодолеваем трудности, радуемся успехам, делимся переживаниями и поддерживаем друг друга. За ежедневными задачами и рабочими процессами порой не хватает времени, чтобы выразить друг другу благодарность и просто сделать что-то приятное.</p>
     <p class="quote rv">Пусть эта инициатива станет именно такой возможностью. Выбирая подарок, представьте улыбку человека, который его получит. Уделите немного времени выбору, красивой упаковке и, возможно, небольшому тёплому посланию. Ведь особенно приятно получать подарок, в котором чувствуются искренность, забота и вложенная частичка души.</p>

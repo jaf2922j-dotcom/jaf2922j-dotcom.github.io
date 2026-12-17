@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--red:#e30613;--blue:#1f4fa3;--yel:#ffc400;--ink:#14213d;--mut:#5d6b82;--line:#e3e8ef;--bg:#f4f6fa;--card:#fff;--ok:#1d8a4a}
+:root{--red:#e31e24;--blue:#3d3189;--yel:#ffd200;--ink:#14213d;--mut:#5d6b82;--line:#e3e8ef;--bg:#f4f6fa;--card:#fff;--ok:#1d8a4a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,Arial,sans-serif}
 header{background:var(--card);border-bottom:1px solid var(--line);padding:16px}
@@ -51,7 +51,7 @@ pre{white-space:pre-wrap;background:#fbfcfe;border:1px solid var(--line);border-
 </style>
 </head>
 <body>
-<header><div class="hw"><div class="dots"><i class="dot" style="background:var(--red)"></i><i class="dot" style="background:var(--yel)"></i><i class="dot" style="background:var(--blue)"></i></div><h1>Ассортимент по маркетам: генератор ссылок</h1></div></header>
+<header><div class="hw"><img src="logo.webp" alt="Makro" style="height:26px;width:auto"><h1>Ассортимент по маркетам · генератор ссылок</h1></div></header>
 <div class="wrap">
 <main class="card">
   <div class="row">
@@ -68,12 +68,12 @@ pre{white-space:pre-wrap;background:#fbfcfe;border:1px solid var(--line);border-
     <div class="cnt" id="cnt">0 <span>маркетов выбрано</span></div>
     <p class="mut" id="brk"></p>
     <button class="main" id="go" disabled>Создать ссылку</button>
-    <p class="mut">Страница создаётся на telegra.ph и открывается прямо внутри Telegram.</p>
+    <p class="mut">Ссылка создаётся сразу. По ней открывается фирменная страница Makro с адресами и маршрутом.</p>
   </div>
   <div class="card res" id="res">
     <label class="f">Готовая ссылка</label>
     <div class="link" id="lnk"></div>
-    <div class="tools" style="margin-top:8px"><button data-copy="lnk">Копировать ссылку</button></div>
+    <div class="tools" style="margin-top:8px"><button data-copy="lnk">Копировать ссылку</button><a id="open" target="_blank" rel="noopener" style="align-self:center;font-weight:700;color:var(--blue)">Открыть ↗</a></div>
     <label class="f">Строка для поста (RU)</label><pre id="tru"></pre><button data-copy="tru">Копировать</button>
     <label class="f" style="margin-top:10px">Строка для поста (UZ)</label><pre id="tuz"></pre><button data-copy="tuz">Копировать</button>
   </div>
@@ -132,21 +132,17 @@ function account(){
 function api(m,p){var b=new URLSearchParams(p);return fetch('https://api.telegra.ph/'+m,{method:'POST',body:b}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw new Error(j.error);return j.result})}
 $('go').onclick=function(){
   var ch=STORES.filter(function(s){return sel[s[0]]});var pru=$('pru').value.trim(),puz=$('puz').value.trim();
-  var title=(pru?pru+' — ':'')+'в каких магазинах Makro';
-  $('go').disabled=true;$('go').textContent='Создаю…';
-  account().then(function(tok){return api('createPage',{access_token:tok,title:title.slice(0,256),author_name:'Makro',content:JSON.stringify(nodes(pru,puz,ch))})})
-  .then(function(pg){show(pg.url,title,ch.length);hist(pg.url,title,ch.length)})
-  .catch(function(e){alert('Не получилось создать страницу: '+e.message+'. Проверьте интернет и попробуйте ещё раз.')})
-  .then(function(){$('go').disabled=false;$('go').textContent='Создать ссылку'});
+  var u=location.origin+location.pathname.replace(/[^\/]*$/,'')+'v/#'+(pru?'p='+encodeURIComponent(pru)+'&':'')+(puz?'u='+encodeURIComponent(puz)+'&':'')+'s='+ch.map(function(s){return parseInt(s[0].slice(1),10)}).join('.');
+  var title=(pru||'Товар')+' — в каких магазинах Makro';show(u,title,ch.length);hist(u,title,ch.length);
 };
 function show(u,t,n){
-  $('lnk').innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>';
+  $('lnk').textContent=u;$('open').href=u;
   $('tru').textContent='📍 Список магазинов ('+n+'), в ассортимент которых входит товар: '+u;
   $('tuz').textContent='📍 Mahsulot assortimentiga kiritilgan do‘konlar ro‘yxati ('+n+' ta): '+u;
   $('res').classList.add('show');$('res').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
-function hist(u,t,n){var h=[];try{h=JSON.parse(localStorage.getItem('tgph_hist')||'[]')}catch(e){}
-  if(u){h.unshift({u:u,t:t,n:n,d:new Date().toLocaleDateString('ru-RU')});h=h.slice(0,30);try{localStorage.setItem('tgph_hist',JSON.stringify(h))}catch(e){}}
+function hist(u,t,n){var h=[];try{h=JSON.parse(localStorage.getItem('mk_hist')||'[]')}catch(e){}
+  if(u){h.unshift({u:u,t:t,n:n,d:new Date().toLocaleDateString('ru-RU')});h=h.slice(0,30);try{localStorage.setItem('mk_hist',JSON.stringify(h))}catch(e){}}
   $('hist').innerHTML=h.length?h.map(function(x){return '<li><a href="'+x.u+'" target="_blank" rel="noopener">'+x.t.replace(/</g,'&lt;')+'</a> · '+x.n+' · '+x.d+'</li>'}).join(''):'<li>Пока нет</li>';}
 document.addEventListener('click',function(e){var id=e.target.dataset.copy;if(!id)return;var t=$(id).textContent;navigator.clipboard.writeText(t).then(function(){var o=e.target.textContent;e.target.textContent='Скопировано ✓';setTimeout(function(){e.target.textContent=o},1400)})});
 render();hist();

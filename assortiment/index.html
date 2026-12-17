@@ -117,7 +117,7 @@ function nodes(pru,puz,ch){
   REG.forEach(function(r){
     var l=ch.filter(function(s){return s[2]===r[0]});if(!l.length)return;
     c.push({tag:'h4',children:['📍 '+r[1]+' / '+r[2]+' — '+l.length]});
-    c.push({tag:'ul',children:l.map(function(s){return {tag:'li',children:[{tag:'b',children:['Makro «'+s[1]+'»']},(s[5]?' — '+s[5]:'')+' · ',{tag:'a',attrs:{href:route(s)},children:['маршрут / yo‘nalish']}]}})});
+    c.push({tag:'ul',children:l.map(function(s){return {tag:'li',children:[{tag:'b',children:[s[0]+' · Makro «'+s[1]+'»']},(s[5]?' — '+s[5]:'')+' · ',{tag:'a',attrs:{href:route(s)},children:['маршрут / yo‘nalish']}]}})});
   });
   c.push({tag:'aside',children:['⚠️ Фактическое наличие товара на момент посещения может меняться в зависимости от покупательского спроса и поставок.']});
   c.push({tag:'aside',children:['⚠️ Do‘konga tashrif buyurgan vaqtda mahsulotning mavjudligi xaridorlar talabi va yetkazib berishga qarab o‘zgarishi mumkin.']});

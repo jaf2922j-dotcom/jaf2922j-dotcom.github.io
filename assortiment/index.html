@@ -68,7 +68,7 @@ pre{white-space:pre-wrap;background:#fbfcfe;border:1px solid var(--line);border-
     <div class="cnt" id="cnt">0 <span>маркетов выбрано</span></div>
     <p class="mut" id="brk"></p>
     <button class="main" id="go" disabled>Создать ссылку</button>
-    <p class="mut">Ссылка создаётся сразу. По ней открывается фирменная страница Makro с адресами и маршрутом.</p>
+    <p class="mut">Создаётся страница telegra.ph: в Telegram она открывается прямо внутри, как «по данным адресам».</p>
   </div>
   <div class="card res" id="res">
     <label class="f">Готовая ссылка</label>
@@ -112,15 +112,16 @@ $('apply').onclick=function(){
 function route(s){return 'https://yandex.uz/maps/?rtext=~'+s[3]+','+s[4]+'&rtt=auto'}
 function nodes(pru,puz,ch){
   var c=[];
-  c.push({tag:'p',children:['🛒 Товар входит в ассортимент ',{tag:'b',children:[ch.length+' '+plural(ch.length)]},' Makro.']});
-  c.push({tag:'p',children:['🇺🇿 Mahsulot ',{tag:'b',children:[ch.length+' ta']},' Makro supermarketi assortimentiga kiritilgan.']});
+  c.push({tag:'p',children:['🛒 '+(pru?pru+' входит':'Товар входит')+' в ассортимент ',{tag:'b',children:[ch.length+' '+plural(ch.length)+' Makro']},'. Нажмите «Маршрут», чтобы построить путь до магазина.']});
+  c.push({tag:'p',children:['🇺🇿 '+(puz||pru||'Mahsulot')+' ',{tag:'b',children:[ch.length+' ta Makro supermarketi']},' assortimentiga kiritilgan. Yo‘l topish uchun «Yo‘nalish» tugmasini bosing.']});
   REG.forEach(function(r){
     var l=ch.filter(function(s){return s[2]===r[0]});if(!l.length)return;
-    c.push({tag:'h4',children:['📍 '+r[1]+' / '+r[2]+' — '+l.length]});
-    c.push({tag:'ul',children:l.map(function(s){return {tag:'li',children:[{tag:'b',children:[s[0]+' · Makro «'+s[1]+'»']},(s[5]?' — '+s[5]:'')+' · ',{tag:'a',attrs:{href:route(s)},children:['маршрут / yo‘nalish']}]}})});
+    c.push({tag:'h3',children:['📍 '+r[1]+' · '+l.length]});
+    l.forEach(function(s){c.push({tag:'p',children:[{tag:'b',children:['Makro «'+s[1]+'» · '+s[0]]},{tag:'br'},'🏠 '+(s[5]||r[1]),{tag:'br'},'🧭 ',{tag:'a',attrs:{href:route(s)},children:['Маршрут / Yo‘nalish']}]})});
   });
-  c.push({tag:'aside',children:['⚠️ Фактическое наличие товара на момент посещения может меняться в зависимости от покупательского спроса и поставок.']});
-  c.push({tag:'aside',children:['⚠️ Do‘konga tashrif buyurgan vaqtda mahsulotning mavjudligi xaridorlar talabi va yetkazib berishga qarab o‘zgarishi mumkin.']});
+  c.push({tag:'hr'});
+  c.push({tag:'aside',children:['⚠️ Товар входит в ассортимент указанных магазинов. Фактическое наличие на момент посещения может меняться в зависимости от спроса и поставок.']});
+  c.push({tag:'aside',children:['⚠️ Mahsulot ko‘rsatilgan do‘konlar assortimentiga kiritilgan. Tashrif vaqtida mavjudligi talab va yetkazib berishga qarab o‘zgarishi mumkin.']});
   return c;
 }
 function plural(n){var a=n%10,b=n%100;if(a===1&&b!==11)return 'супермаркета';return 'супермаркетов'}
@@ -132,8 +133,12 @@ function account(){
 function api(m,p){var b=new URLSearchParams(p);return fetch('https://api.telegra.ph/'+m,{method:'POST',body:b}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw new Error(j.error);return j.result})}
 $('go').onclick=function(){
   var ch=STORES.filter(function(s){return sel[s[0]]});var pru=$('pru').value.trim(),puz=$('puz').value.trim();
-  var u=location.origin+location.pathname.replace(/[^\/]*$/,'')+'v/#'+(pru?'p='+encodeURIComponent(pru)+'&':'')+(puz?'u='+encodeURIComponent(puz)+'&':'')+'s='+ch.map(function(s){return parseInt(s[0].slice(1),10)}).join('.');
-  var title=(pru||'Товар')+' — в каких магазинах Makro';show(u,title,ch.length);hist(u,title,ch.length);
+  var title=pru?pru+' — где купить в Makro':'Магазины Makro, где есть товар';
+  $('go').disabled=true;$('go').textContent='Создаю…';
+  account().then(function(tok){return api('createPage',{access_token:tok,title:title.slice(0,256),author_name:'Makro',content:JSON.stringify(nodes(pru,puz,ch))})})
+  .then(function(pg){show(pg.url,title,ch.length);hist(pg.url,title,ch.length)})
+  .catch(function(e){alert('Не получилось создать страницу: '+e.message+'. Проверьте интернет и попробуйте ещё раз.')})
+  .then(function(){$('go').disabled=false;$('go').textContent='Создать ссылку'});
 };
 function show(u,t,n){
   $('lnk').textContent=u;$('open').href=u;

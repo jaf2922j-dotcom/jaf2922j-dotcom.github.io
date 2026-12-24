@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Аудит департамента маркетинга Makro · декабрь 2026</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+@font-face{font-family:Manrope;font-weight:400;src:url(../fonts/manrope-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Manrope;font-weight:600;src:url(../fonts/manrope-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Manrope;font-weight:700;src:url(../fonts/manrope-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Manrope;font-weight:800;src:url(../fonts/manrope-cyrillic-800-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Manrope;font-weight:400;src:url(../fonts/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;src:url(../fonts/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;src:url(../fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;src:url(../fonts/manrope-latin-800-normal.woff2) format("woff2")}
+:root{--g:#0E4A36;--g2:#1F8A5B;--g3:#E8F3EC;--ink:#14201B;--mut:#5B6B63;--line:#D9E3DD;--warn:#B7791F;--bad:#B83A3A;--bg:#F6F8F6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.55}
+a{color:var(--g2)}
+header.top{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;align-items:center;gap:16px;padding:10px 24px;flex-wrap:wrap}
+header.top b{font-weight:800;letter-spacing:.02em}
+header.top nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+header.top nav a{color:#cfe6da;text-decoration:none;font-size:13px;padding:4px 8px;border-radius:6px}
+header.top nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--g);font-weight:700;text-decoration:none;padding:8px 14px;border-radius:8px;font-size:14px;border:0;cursor:pointer}
+.btn.alt{background:var(--g2);color:#fff}
+main{max-width:1120px;margin:0 auto;padding:0 24px 60px}
+.hero{background:linear-gradient(135deg,var(--g),#145c44);color:#fff;border-radius:0 0 20px 20px;padding:44px 40px 36px;margin:0 -24px 28px}
+.hero small{text-transform:uppercase;letter-spacing:.12em;color:#9fd1b8;font-weight:700;font-size:12px}
+.hero h1{font-size:38px;line-height:1.15;margin:8px 0 10px;font-weight:800}
+.hero p{max-width:760px;color:#d9eee3;margin:0 0 20px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;font-weight:800;line-height:1.1}
+.kpi span{font-size:13px;color:#cfe6da}
+section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 30px;margin:0 0 20px;break-inside:avoid-page}
+section h2{margin:0 0 4px;font-size:24px;font-weight:800;color:var(--g);display:flex;gap:10px;align-items:baseline}
+section h2 .n{font-size:14px;color:var(--g2);font-weight:800;background:var(--g3);border-radius:6px;padding:2px 8px}
+.lead{color:var(--mut);margin:0 0 18px}
+h3{font-size:16px;margin:20px 0 8px;font-weight:800}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+.why div{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:14px}
+.why b{display:block;color:var(--g);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th{text-align:left;background:var(--g3);color:var(--g);font-weight:700;padding:8px 10px;font-size:13px}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.ok{background:#E3F4EA;color:#1F7A4D}.mid{background:#FBF0DC;color:#8A5A12}.no{background:#F8E3E3;color:#9B2C2C}.info{background:#E6EEF8;color:#2B5287}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card h4{margin:0 0 6px;font-size:15px}
+.card p,.card ul{margin:0;font-size:14px;color:#33433b}
+ul{padding-left:18px;margin:6px 0}li{margin:3px 0}
+.note{background:var(--g3);border-left:4px solid var(--g2);padding:10px 14px;border-radius:8px;font-size:14px;margin:12px 0}
+.note.w{background:#FBF4E6;border-color:var(--warn)}
+/* org chart */
+.org{display:flex;flex-direction:column;align-items:center;gap:0}
+.org .box{border:2px solid var(--g);border-radius:10px;padding:8px 14px;text-align:center;background:#fff;font-size:13px;min-width:180px}
+.org .box b{display:block;font-size:14px}
+.org .box.vac{border-style:dashed;border-color:#C9A3A3;color:#9B2C2C;background:#FDF7F7}
+.org .box.main{background:var(--g);color:#fff}
+.org .v{width:2px;height:16px;background:var(--g)}
+.org .row{display:flex;gap:28px;justify-content:center;position:relative;padding-top:16px}
+.org .row::before{content:"";position:absolute;top:0;left:25%;right:25%;height:2px;background:var(--g)}
+.org .col{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative}
+.org .col::before{content:"";position:absolute;top:-16px;left:50%;width:2px;height:16px;background:var(--g)}
+.org .ppl{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:470px}
+.org .ppl .box{min-width:140px;padding:6px 10px}
+/* flow */
+.flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin:10px 0 6px}
+.step{flex:1;min-width:120px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;position:relative;margin-right:18px}
+.step:last-child{margin-right:0}
+.step::after{content:"";position:absolute;right:-14px;top:50%;margin-top:-6px;border:6px solid transparent;border-left:8px solid var(--g2)}
+.step:last-child::after{display:none}
+.step b{display:block;color:var(--g);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.step.hl{background:var(--g);color:#fff;border-color:var(--g)}
+.step.hl b{color:#9fd1b8}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:7px;margin:8px 0}
+.bar{display:grid;grid-template-columns:220px 1fr 90px;gap:10px;align-items:center;font-size:13px}
+.bar i{display:block;height:14px;border-radius:4px;background:var(--g2)}
+.bar i.g{background:var(--g)}.bar i.r{background:#C96A6A}.bar i.y{background:#D6A84A}
+.bar em{font-style:normal;font-weight:700;text-align:right}
+/* timeline */
+.tl{position:relative;margin:10px 0 0 8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl div{position:relative;margin:0 0 12px;font-size:14px}
+.tl div::before{content:"";position:absolute;left:-29px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--g2);border:2px solid #fff;box-shadow:0 0 0 1px var(--g2)}
+.tl div.out::before{background:#C96A6A;box-shadow:0 0 0 1px #C96A6A}
+.tl b{color:var(--g)}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:6px 0;background:#fff}
+details summary{cursor:pointer;font-weight:700;color:var(--g)}
+details[open]{background:#FBFDFB}
+details p{margin:8px 0 2px;font-size:14px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.links a{border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:var(--ink);font-size:14px;background:var(--bg)}
+.links a b{display:block;color:var(--g)}
+footer{color:var(--mut);font-size:12px;text-align:center;margin-top:20px}
+@media screen and (max-width:820px){.kpis,.why,.grid3{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 70px}.hero h1{font-size:28px}.step{min-width:42%;margin-bottom:10px}.org .row{flex-direction:column;align-items:center}.org .row::before{display:none}}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff;font-size:11.5px}
+  header.top,.noprint{display:none!important}
+  .hero{margin:0 0 14px;border-radius:12px;padding:24px 26px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{border:1px solid var(--line);padding:16px 18px;margin:0 0 12px;break-inside:auto}
+  section.pb{break-before:page}
+  table,.flow,.card,.org,details,.bars,.grid2>div,.tl{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .step{margin-bottom:0}
+  details{border:0;padding:4px 0;margin:2px 0}
+  details summary{list-style:none}
+  details>*{display:block}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <b>MAKRO · АУДИТ МАРКЕТИНГА</b>
+  <nav>
+    <a href="#s1">Зачем</a><a href="#s2">Структура</a><a href="#s3">Люди и стаж</a><a href="#s4">Текучка</a><a href="#s5">Процессы</a><a href="#s6">Нагрузка</a><a href="#s7">Результаты</a><a href="#s8">Деньги</a><a href="#s9">Бюджет 2027</a><a href="#s10">Программы</a><a href="#s11">Риски</a><a href="#s12">План 2027</a><a href="#s13">Вопросы</a>
+  </nav>
+  <a class="btn" href="audit-marketing-makro.pdf" download>⬇ Скачать PDF</a>
+</header>
+
+<main>
+<div class="hero">
+  <small>Департамент маркетинга и рекламы · Makro · декабрь 2026</small>
+  <h1>Материалы к аудиту департамента маркетинга</h1>
+  <p>Что делает департамент, зачем и почему так; кто работает и с какого времени; как устроены процессы; сколько заработали и потратили; что работает, что нет и что нужно для 2027 года.</p>
+  <div class="kpis">
+    <div class="kpi"><b>7</b><span>человек сейчас · было ~20</span></div>
+    <div class="kpi"><b>55</b><span>магазинов · 25 супермаркетов и 30 у дома</span></div>
+    <div class="kpi"><b>3,95 млрд</b><span>сум дохода от партнёров 2026 (SAP, по 20.10, без НДС)</span></div>
+    <div class="kpi"><b>2,38 млрд</b><span>сум бюджет 2027 · 0,33% товарооборота</span></div>
+  </div>
+  <div class="links noprint" style="margin-top:16px">
+    <a href="../marketing/" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)"><b style="color:#9fd1b8">Сайт отдела</b>команда, медиакит, проблемы</a>
+    <a href="../makro-proekty-2027/" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)"><b style="color:#9fd1b8">Проекты 2027</b>21 проект и бюджет</a>
+  </div>
+</div>
+
+<!-- 1 -->
+<section id="s1">
+  <h2><span class="n">01</span>Зачем нужен маркетинг Makro</h2>
+  <p class="lead">Аудит маркетинга обычно проверяет шесть блоков: среду, стратегию, организацию, процессы и системы, эффективность и отдельные функции. Материал построен в этом порядке.</p>
+  <div class="why">
+    <div><b>Что</b>Продвижение сети: промо, бренд, оформление магазинов, digital, лояльность, продажа рекламы поставщикам.</div>
+    <div><b>Зачем</b>Трафик и средний чек в магазинах, доход от поставщиков за рекламу и места продаж, узнаваемость бренда.</div>
+    <div><b>Почему так</b>Своего бюджета на промо в 2026 году не было, поэтому вся модель построена на деньгах партнёров.</div>
+  </div>
+  <h3>Модель работы: «акции за счёт партнёров»</h3>
+  <div class="flow">
+    <div class="step"><b>1</b>Договариваемся с поставщиком вместе с категорийным менеджером</div>
+    <div class="step"><b>2</b>Поставщик платит за призы, POSM, рекламу и места продаж</div>
+    <div class="step"><b>3</b>Маркетинг делает механику, дизайн и печать</div>
+    <div class="step"><b>4</b>Запуск: магазины, экраны, соцсети, приложение</div>
+    <div class="step hl"><b>Итог</b>Трафик для сети и доход без расходов компании</div>
+  </div>
+  <h3>Чем занимается департамент</h3>
+  <div class="grid3">
+    <div class="card"><h4>Промо</h4><p>Регулярные акции каждые 14 дней, фрукты и овощи на выходные, праздники, розыгрыши.</p></div>
+    <div class="card"><h4>Retail Media</h4><p>Продажа рекламы, ДМП, экранов SmartCast и LED по медиакиту вместе с коммерцией.</p></div>
+    <div class="card"><h4>Бренд и магазины</h4><p>Makro yangi zamon, навигация, фасады, открытия, своя печать POSM, брендбук.</p></div>
+    <div class="card"><h4>Digital и контент</h4><p>Instagram, Telegram, сайт, видео с поставщиками и подрядчиком, карточки на картах.</p></div>
+    <div class="card"><h4>Лояльность</h4><p>Приложение и карта лояльности вместе с Abex Lab, колл-центр, обратная связь.</p></div>
+    <div class="card"><h4>Помощь другим отделам</h4><p>Коммерция, B2B, e-commerce (Uzum Tezkor, Яндекс), HR, операционный блок, финансы.</p></div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="s2" class="pb">
+  <h2><span class="n">02</span>Структура департамента</h2>
+  <p class="lead">Целевая структура: 17 позиций. Работают 7 человек (41%). Директора и начальников отделов нет, оба отдела ведёт заместитель директора.</p>
+  <div class="org">
+    <div class="box vac"><b>Директор департамента</b>вакансия</div>
+    <div class="v"></div>
+    <div class="box main"><b>Заместитель директора департамента</b>ведёт департамент и оба отдела</div>
+    <div class="row">
+      <div class="col">
+        <div class="box vac"><b>Отдел рекламы и бренда</b>начальник: вакансия</div>
+        <div class="ppl">
+          <div class="box"><b>Бренд-дизайнер, арт-менеджер</b></div>
+          <div class="box"><b>Графический дизайнер</b></div>
+          <div class="box"><b>Моушн-дизайнер</b></div>
+          <div class="box"><b>Маркетолог</b></div>
+          <div class="box vac"><b>SMM-менеджер</b>срочно</div>
+          <div class="box vac"><b>Фото- и видеограф</b>срочно</div>
+          <div class="box vac"><b>Копирайтер</b></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="box vac"><b>Отдел маркетинга и конъюнктуры</b>начальник: вакансия</div>
+        <div class="ppl">
+          <div class="box"><b>Маркетолог</b>промо, магазины, договоры</div>
+          <div class="box"><b>Маркетолог</b>CRM, SmartCast</div>
+          <div class="box vac"><b>Промо-менеджер</b></div>
+          <div class="box vac"><b>Trade-маркетолог</b></div>
+          <div class="box vac"><b>Аналитик и CRM-менеджер</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Сплошная рамка: позиция занята. Пунктир: вакансия. Работу по вакансиям сейчас делают оставшиеся сотрудники, каждый совмещает 2–5 ролей.</div>
+  <h3>Функции: было и сейчас</h3>
+  <table>
+    <tr><th>Функция</th><th>Было людей</th><th>Сейчас</th><th>Кто ведёт сейчас</th></tr>
+    <tr><td>Руководство департамента</td><td>3</td><td>1</td><td>Заместитель директора</td></tr>
+    <tr><td>Дизайн и реклама</td><td>4</td><td>3</td><td>Бренд-, графический и моушн-дизайнер</td></tr>
+    <tr><td>Маркетологи</td><td>4</td><td>3</td><td>У каждого ещё 2–5 ролей</td></tr>
+    <tr><td>Промо (бакалея, нон-фуд)</td><td>2</td><td>0</td><td>Маркетологи обоих отделов</td></tr>
+    <tr><td>Trade-маркетинг</td><td>1</td><td>0</td><td>Маркетинг вместе с коммерцией</td></tr>
+    <tr><td>CRM, SAP, отчётность</td><td>1</td><td>0</td><td>Маркетолог и заместитель директора</td></tr>
+    <tr><td>Аналитика маркетинга</td><td>1</td><td>0</td><td>Руководство и маркетологи</td></tr>
+    <tr><td>Обходы и аудит магазинов</td><td>1</td><td>0</td><td>Маркетолог, на личной машине</td></tr>
+    <tr><td>Печать POSM</td><td>1</td><td>0</td><td>Команда в общем потоке</td></tr>
+    <tr><td>Договоры, документы, ДМП</td><td>1</td><td>0</td><td>Маркетолог</td></tr>
+    <tr><td>Проверка промо-товаров</td><td>1</td><td>0</td><td>Заместитель директора и маркетолог</td></tr>
+    <tr><td>SMM и ответы клиентам</td><td>2</td><td>0</td><td>Маркетолог и заместитель директора</td></tr>
+  </table>
+</section>
+
+<!-- 3 -->
+<section id="s3" class="pb">
+  <h2><span class="n">03</span>Люди: кто и с какого времени работает</h2>
+  <p class="lead">Вся текущая команда собрана с августа 2025 года. Дольше года в маркетинге работают 2 человека из 7.</p>
+  <table>
+    <tr><th>Сотрудник</th><th>Должность</th><th>В департаменте с</th><th>Стаж в отделе</th><th>Основные зоны</th></tr>
+    <tr><td>Дехканов Жаъфархон</td><td>Заместитель директора департамента</td><td>08.2026 (в Makro с 06.2016)</td><td>4 мес.</td><td>Руководство, переговоры с поставщиками, бюджет, проекты, отчётность</td></tr>
+    <tr><td>Кадыров Фаррух</td><td>Моушн-дизайнер</td><td>11.08.2025</td><td>1 год 4 мес.</td><td>Видео для экранов и соцсетей</td></tr>
+    <tr><td>Усарова Наргиз</td><td>Маркетолог</td><td>21.10.2025</td><td>1 год 2 мес.</td><td>Промо, SMM, контент, сезонные кампании</td></tr>
+    <tr><td>Курбонов Рамазон</td><td>Маркетолог</td><td>27.03.2026</td><td>9 мес.</td><td>Магазины, подрядчики, договоры, ДМП, открытия</td></tr>
+    <tr><td>Тухтамуродов Иброхим</td><td>Графический дизайнер</td><td>04.05.2026</td><td>7 мес.</td><td>Макеты акций, POSM, печать</td></tr>
+    <tr><td>Пердебаев Абдувахоб</td><td>Маркетолог</td><td>04.08.2026</td><td>4 мес.</td><td>CRM, SmartCast, тексты, отчёты</td></tr>
+    <tr><td>Саидумаров Азам</td><td>Бренд-дизайнер и арт-менеджер</td><td>01.12.2026</td><td>1 мес.</td><td>Брендбук, фасады, визуал бренда</td></tr>
+  </table>
+  <div class="note w">Стаж посчитан на декабрь 2026 года. Дату работы в Makro до перевода в маркетинг и точный штат прошлых лет стоит сверить с HR.</div>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2><span class="n">04</span>Текучка и как менялась команда</h2>
+  <p class="lead">Команда сократилась примерно с 20 человек (2024 год) до 7 при тех же 55 магазинах. Нагрузка на одного сотрудника выросла почти в 3 раза.</p>
+  <div class="grid2">
+    <div>
+      <h3>Численность</h3>
+      <div class="bars">
+        <div class="bar"><span>2024 год</span><i class="g" style="width:100%"></i><em>~20</em></div>
+        <div class="bar"><span>Целевая структура</span><i style="width:85%"></i><em>17</em></div>
+        <div class="bar"><span>Декабрь 2026</span><i class="r" style="width:35%"></i><em>7</em></div>
+      </div>
+      <h3>Магазинов на одного сотрудника</h3>
+      <div class="bars">
+        <div class="bar"><span>Было</span><i class="g" style="width:35%"></i><em>~3</em></div>
+        <div class="bar"><span>Сейчас</span><i class="r" style="width:100%"></i><em>~8</em></div>
+      </div>
+    </div>
+    <div>
+      <h3>Хронология</h3>
+      <div class="tl">
+        <div class="out"><b>2024–2025.</b> Ушла прежняя команда, которая вела концепцию Makro yangi zamon. Около 20 человек.</div>
+        <div><b>08–10.2025.</b> Пришли моушн-дизайнер и маркетолог.</div>
+        <div class="out"><b>2025–2026.</b> Ушли trade-маркетолог, промо-менеджер, модератор соцсетей. Замену не взяли.</div>
+        <div><b>03–05.2026.</b> Пришли маркетолог и графический дизайнер.</div>
+        <div class="out"><b>2026.</b> Ушёл директор департамента, позиция свободна.</div>
+        <div><b>08.2026.</b> Переведён заместитель директора из коммерции, пришёл маркетолог.</div>
+        <div><b>12.2026.</b> Пришёл бренд-дизайнер и арт-менеджер.</div>
+      </div>
+    </div>
+  </div>
+  <h3>Почему уходят люди и что делаем</h3>
+  <table>
+    <tr><th>Причина</th><th>Что делаем</th><th>Что нужно</th></tr>
+    <tr><td>Нагрузка: 2–5 ролей на человека, работа после 18:00 и в выходные</td><td>Приоритеты задач, ИИ-инструменты, видео за счёт поставщиков</td><td>Закрыть ключевые вакансии</td></tr>
+    <tr><td>Оплата не пересмотрена после испытательного срока и роста обязанностей</td><td>Обоснование подано руководству</td><td>Решение по оплате</td></tr>
+    <tr><td>Нет техники и обучения</td><td>Учимся друг у друга, свои подписки</td><td>Компьютер, обучение, оборудование</td></tr>
+    <tr><td>Нет руководителей отделов</td><td>Заместитель ведёт оба отдела</td><td>Решение по директору и начальникам</td></tr>
+  </table>
+  <div class="note">Специалисты такого профиля востребованы на рынке. Удержать команду дешевле, чем заново искать и обучать.</div>
+</section>
+
+<!-- 5 -->
+<section id="s5" class="pb">
+  <h2><span class="n">05</span>Процессы: как мы работаем, по шагам</h2>
+  <p class="lead">Основные процессы, сроки и кто отвечает.</p>
+
+  <h3>Регулярное промо · цикл 14 дней · 400–500 SKU</h3>
+  <div class="flow">
+    <div class="step"><b>Д−18</b>Коммерция запрашивает позиции у поставщиков</div>
+    <div class="step"><b>Д−16</b>Поставщики сдают позиции и цены</div>
+    <div class="step"><b>Д−14</b>Маркетинг проверяет цены и остатки, согласует список</div>
+    <div class="step"><b>Д−10</b>Дизайн, ценники, печать, передача в магазины</div>
+    <div class="step hl"><b>Старт</b>Акция в магазинах, на экранах и в соцсетях</div>
+  </div>
+
+  <h3>Фрукты и овощи выходного дня</h3>
+  <div class="flow">
+    <div class="step"><b>Четверг</b>Закупка сдаёт позиции</div>
+    <div class="step"><b>Четверг вечер</b>Макет и публикация</div>
+    <div class="step hl"><b>Пт–Вс</b>Акция во всех магазинах</div>
+    <div class="step"><b>Пн</b>Итоги продаж</div>
+  </div>
+
+  <h3>Продажа рекламы и мест продаж (ДМП)</h3>
+  <div class="flow">
+    <div class="step"><b>1</b>Медиакит: 14 форматов рекламы и 6 форматов ДМП, цены по магазинам</div>
+    <div class="step"><b>2</b>Категорийный менеджер или маркетинг предлагает поставщику</div>
+    <div class="step"><b>3</b>Договор через юристов</div>
+    <div class="step"><b>4</b>Размещение и фотоотчёт</div>
+    <div class="step hl"><b>5</b>Оплата, доход в SAP</div>
+  </div>
+
+  <h3>Открытие магазина</h3>
+  <div class="flow">
+    <div class="step"><b>−30 дней</b>Навигация, фасад, логотипы по стандарту</div>
+    <div class="step"><b>−14 дней</b>Программа: ведущий, ди-джей, подарки</div>
+    <div class="step"><b>−7 дней</b>Анонс в соцсетях и на экранах</div>
+    <div class="step hl"><b>День 0</b>Открытие и розыгрыш</div>
+  </div>
+  <p style="font-size:14px">Стоимость открытия снижена примерно со 170 до 60 млн сум. Последнее открытие (Алмалык) обошлось в 40–50 млн.</p>
+
+  <h3>Заявка на дизайн и работы в магазине</h3>
+  <div class="flow">
+    <div class="step"><b>1</b>Заявка от отдела или магазина</div>
+    <div class="step"><b>2</b>Заместитель ставит приоритет</div>
+    <div class="step"><b>3</b>Дизайнер делает макет</div>
+    <div class="step"><b>4</b>Печать на своём плоттере или у подрядчика через закупку</div>
+    <div class="step hl"><b>5</b>Монтаж и фотоотчёт маркетолога</div>
+  </div>
+  <h3>Кто согласует</h3>
+  <table>
+    <tr><th>Что</th><th>Готовит</th><th>Согласует</th></tr>
+    <tr><td>Промо-список</td><td>Коммерция, маркетинг</td><td>Заместитель директора маркетинга</td></tr>
+    <tr><td>Розыгрыши и праздники</td><td>Маркетинг</td><td>Руководство, юристы</td></tr>
+    <tr><td>Подрядчики и закупки</td><td>Маркетинг ставит ТЗ</td><td>Закупка, главный бухгалтер, финансовый директор</td></tr>
+    <tr><td>Договоры по рекламе</td><td>Маркетолог</td><td>Юристы, коммерция</td></tr>
+    <tr><td>Бюджет</td><td>Заместитель директора</td><td>Финансы, руководство</td></tr>
+  </table>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2><span class="n">06</span>Нагрузка команды</h2>
+  <div class="grid3">
+    <div class="card"><h4>100+ макетов</h4><p>за 2 недели на двух дизайнеров</p></div>
+    <div class="card"><h4>400–500 SKU</h4><p>в каждом промо-цикле, раз в 14 дней</p></div>
+    <div class="card"><h4>2–5 ролей</h4><p>у каждого сотрудника вместе со своей должностью</p></div>
+    <div class="card"><h4>После 18:00</h4><p>регулярно и в выходные, переработки не оплачиваются</p></div>
+    <div class="card"><h4>11 функций</h4><p>без отдельного сотрудника</p></div>
+    <div class="card"><h4>Объезды</h4><p>55 магазинов на личных машинах, служебного транспорта нет</p></div>
+  </div>
+  <h3>Задач и направлений на человека</h3>
+  <div class="bars">
+    <div class="bar"><span>Заместитель директора</span><i class="g" style="width:100%"></i><em>30 задач</em></div>
+    <div class="bar"><span>Маркетолог (промо, SMM)</span><i style="width:47%"></i><em>14</em></div>
+    <div class="bar"><span>Маркетолог (магазины)</span><i style="width:40%"></i><em>12</em></div>
+    <div class="bar"><span>Маркетолог (CRM)</span><i style="width:37%"></i><em>11</em></div>
+    <div class="bar"><span>Дизайнеры</span><i style="width:20%"></i><em>по 6</em></div>
+  </div>
+  <div class="note">Пример: у одного маркетолога было 2 направления и 4 задачи, стало 7 направлений и 32 задачи. Это работа двух позиций.</div>
+</section>
+
+<!-- 7 -->
+<section id="s7" class="pb">
+  <h2><span class="n">07</span>Что сделано в 2026 году</h2>
+  <table>
+    <tr><th>Направление</th><th>Результат</th></tr>
+    <tr><td>Открытия</td><td>9 магазинов в концепции Makro yangi zamon. Экономия около 110 млн на каждом открытии, около 1 млрд на 9 (оценка)</td></tr>
+    <tr><td>Ребрендинг</td><td>14+ магазинов обновлено, 45 указателей и 42 фасадных флажка</td></tr>
+    <tr><td>Промо</td><td>100+ акций. Крупные кампании за счёт партнёров: Египет, Вьетнам, Sardor Snack, скретч-карты, 11.11, Зелёная пятница, День Конституции, 16 лет Makro, Vita500</td></tr>
+    <tr><td>Медиакит</td><td>Обновлён впервые с 2024 года, все поверхности 55 магазинов замерены. Rozmetov ~1 млрд, Pepsi 800 млн, LED Bahroma 10 млн/мес при стандарте 2,5 млн</td></tr>
+    <tr><td>Новые поставщики</td><td>При входе в сеть обязательно покупают маркетинговую услугу</td></tr>
+    <tr><td>КДВ (Яшкино) 2027</td><td>Доп. стойки и продвижение, более 300–400 млн сум</td></tr>
+    <tr><td>Своя печать</td><td>Сотни постеров А1 на своём плоттере, скидочные указатели и ценники в едином стиле</td></tr>
+    <tr><td>Экраны</td><td>Переход с TV Line на SmartCast, ролики во всех магазинах сразу</td></tr>
+    <tr><td>Приложение</td><td>С Abex Lab восстановлены вход и SMS-коды (версия 9.8.6), добавлена геолокация магазина</td></tr>
+    <tr><td>Расходы</td><td>Ремонт и оформление дешевле на 20–25% там, где маркетинг подбирал подрядчиков</td></tr>
+    <tr><td>Планирование</td><td>Бюджет 2027 (первый за 2 года), стратегия 2027, промо-календарь, 21 проект на 2027</td></tr>
+    <tr><td>Бренд</td><td>Начат брендбук, пилотный фасад, опросник для руководства</td></tr>
+  </table>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2><span class="n">08</span>Деньги: доход и расходы 2026</h2>
+  <p class="lead">Доход от поставщиков за маркетинг: 3,95 млрд сум без НДС (4,42 млрд с НДС), 33 партнёра, 179 документов SAP, 1 января – 20 октября.</p>
+  <div class="grid2">
+    <div>
+      <h3>За что платили партнёры, млн сум</h3>
+      <div class="bars">
+        <div class="bar"><span>Доп. места продаж</span><i class="g" style="width:100%"></i><em>1 375</em></div>
+        <div class="bar"><span>Маркетинговые услуги</span><i style="width:67%"></i><em>922</em></div>
+        <div class="bar"><span>Холодильники</span><i style="width:55%"></i><em>758</em></div>
+        <div class="bar"><span>Транспорт, каталог</span><i style="width:32%"></i><em>444</em></div>
+        <div class="bar"><span>Прикассовая зона</span><i style="width:26%"></i><em>357</em></div>
+        <div class="bar"><span>Соцсети, семплинг</span><i style="width:7%"></i><em>90</em></div>
+      </div>
+    </div>
+    <div>
+      <h3>Средний доход в месяц, млн сум</h3>
+      <div class="bars">
+        <div class="bar"><span>Январь–июнь</span><i class="g" style="width:100%"></i><em>455</em></div>
+        <div class="bar"><span>Июль–сентябрь</span><i class="y" style="width:81%"></i><em>367</em></div>
+      </div>
+      <div class="note w">Доход снизился со второго полугодия: часть крупных поставщиков не работает с сетью из-за задолженности компании. Работа маркетинга (медиакит, цены) здесь не причина.</div>
+      <h3>Окупаемость маркетинга 2026</h3>
+      <table>
+        <tr><td>Расходы на маркетинг</td><td><b>1,33 млрд</b> (0,25% товарооборота)</td></tr>
+        <tr><td>Доход от партнёров (по дашборду бюджета)</td><td><b>1,13 млрд</b> · 85% расходов</td></tr>
+        <tr><td>С ретро-бонусом 1%</td><td><b>488%</b> покрытия</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="s9" class="pb">
+  <h2><span class="n">09</span>Бюджет 2027: как построен</h2>
+  <p class="lead">2,38 млрд сум на год, 0,33% от плана товарооборота 710 млрд. Первый бюджет отдела за 2 года.</p>
+  <h3>Как составляли</h3>
+  <div class="flow">
+    <div class="step"><b>1</b>Факт расходов 2026 по договорам</div>
+    <div class="step"><b>2</b>Промо-календарь и праздники 2027</div>
+    <div class="step"><b>3</b>Коммерческие предложения подрядчиков</div>
+    <div class="step"><b>4</b>Проекты развития с расчётом окупаемости</div>
+    <div class="step hl"><b>5</b>Сдан в финансы, покрытие ретро-бонусом 299%</div>
+  </div>
+  <div class="grid2">
+    <div>
+      <h3>По направлениям, млн сум</h3>
+      <div class="bars">
+        <div class="bar"><span>Бренд и магазины</span><i class="g" style="width:100%"></i><em>531</em></div>
+        <div class="bar"><span>Digital и контент</span><i style="width:98%"></i><em>522</em></div>
+        <div class="bar"><span>ТВ и звук (Retail Media)</span><i style="width:75%"></i><em>400</em></div>
+        <div class="bar"><span>Резерв и обеспечение</span><i style="width:53%"></i><em>284</em></div>
+        <div class="bar"><span>Лояльность</span><i style="width:49%"></i><em>258</em></div>
+        <div class="bar"><span>Видимость (карты, автобусы)</span><i style="width:43%"></i><em>227</em></div>
+        <div class="bar"><span>Промо и подарки</span><i style="width:29%"></i><em>156</em></div>
+      </div>
+    </div>
+    <div>
+      <h3>По типу расходов, млн сум</h3>
+      <table>
+        <tr><th>Тип</th><th>Сумма</th></tr>
+        <tr><td>Ежемесячное обеспечение (подрядчики, подписки)</td><td>774</td></tr>
+        <tr><td>Праздники и сезон</td><td>977</td></tr>
+        <tr><td>Проекты развития</td><td>627</td></tr>
+        <tr><td><b>Итого</b></td><td><b>2 378</b></td></tr>
+      </table>
+      <p style="font-size:13px;color:var(--mut)">Вне бюджета, по отдельной смете: открытия, обновление магазинов, расширение CRM.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <h2><span class="n">10</span>Программы и инструменты</h2>
+  <table>
+    <tr><th>Инструмент</th><th>Для чего</th><th>Статус</th></tr>
+    <tr><td>SAP</td><td>Доход от партнёров, промо, отчёты</td><td><span class="tag ok">работает</span></td></tr>
+    <tr><td>SmartCast</td><td>Ролики на экранах во всех магазинах</td><td><span class="tag mid">частично</span> Фергана на старых экранах, колонок нет</td></tr>
+    <tr><td>Приложение и лояльность (Abex Lab)</td><td>Карта, вход, SMS, геолокация</td><td><span class="tag ok">восстановлено</span> старая система ~2 года была без поддержки</td></tr>
+    <tr><td>Adobe и ИИ-подписки</td><td>Дизайн, видео, тексты RU и UZ</td><td><span class="tag ok">работает</span> раньше платили сами</td></tr>
+    <tr><td>Плоттер Epson SC-T3200</td><td>Своя печать POSM</td><td><span class="tag mid">с перебоями</span> ремонт раз в 2 мес., ~8,7 млн</td></tr>
+    <tr><td>CRM и рекламные SMS</td><td>Рассылки, эффект акций для поставщиков</td><td><span class="tag no">нет</span> нет специалиста и системы</td></tr>
+    <tr><td>Карточки на картах (Яндекс, 2ГИС, Google)</td><td>Адреса и рейтинг магазинов</td><td><span class="tag no">ошибки</span> в бюджете 2027</td></tr>
+    <tr><td>TV Line</td><td>Старые экраны</td><td><span class="tag no">остановлен</span> договор прекращён</td></tr>
+    <tr><td>Компьютеры дизайнеров</td><td>Макеты и видео</td><td><span class="tag mid">1 из 2</span> моушн-дизайнер на своём ПК</td></tr>
+    <tr><td>Фото, видео, свет, микрофон</td><td>Свой контент</td><td><span class="tag no">нет</span></td></tr>
+    <tr><td>Служебный транспорт</td><td>Объезды магазинов</td><td><span class="tag no">нет</span></td></tr>
+    <tr><td>Обучение</td><td>Курсы, выставки</td><td><span class="tag mid">запрос подан</span></td></tr>
+  </table>
+</section>
+
+<!-- 11 -->
+<section id="s11" class="pb">
+  <h2><span class="n">11</span>Риски и что не работает</h2>
+  <table>
+    <tr><th>Риск</th><th>Влияние</th><th>Мера</th><th>Статус</th></tr>
+    <tr><td>Управление держится на одном человеке</td><td><span class="tag no">высокое</span></td><td>Директор и начальники отделов</td><td>Нужно решение</td></tr>
+    <tr><td>Уход сотрудников</td><td><span class="tag no">высокое</span></td><td>Оплата, техника, обучение</td><td>Нужно решение</td></tr>
+    <tr><td>Долги перед поставщиками: меньше промо и рекламы, сервис-уровень ~35%</td><td><span class="tag no">высокое</span></td><td>График погашения, маркетинговый бюджет в договорах</td><td>Нужно решение</td></tr>
+    <tr><td>13 магазинов ждут работ: навигация, фасады, свет</td><td><span class="tag mid">среднее</span></td><td>Задачи и подрядчики готовы</td><td>Ждёт оплаты</td></tr>
+    <tr><td>Нет CRM: эффект акций не измеряется</td><td><span class="tag mid">среднее</span></td><td>CRM-специалист, рассылки</td><td>Вакансия</td></tr>
+    <tr><td>Направление бренда не утверждено</td><td><span class="tag mid">среднее</span></td><td>Брендбук, опросник руководству</td><td>I кв. 2027</td></tr>
+    <tr><td>Instagram ~100 тыс. вместо 120 тыс.</td><td><span class="tag mid">среднее</span></td><td>План SMM 2027</td><td>В работе</td></tr>
+    <tr><td>Подрядчик по ремонту один, качество среднее</td><td><span class="tag mid">среднее</span></td><td>Тендер закупки вместе с маркетингом</td><td>Нужно решение</td></tr>
+  </table>
+</section>
+
+<!-- 12 -->
+<section id="s12">
+  <h2><span class="n">12</span>План и KPI на 2027 год</h2>
+  <div class="grid2">
+    <div>
+      <h3>5 направлений</h3>
+      <ul>
+        <li><b>Retail Media:</b> рост дохода от поставщиков, экраны и звук во всех магазинах.</li>
+        <li><b>Лояльность и CRM:</b> рассылки, персональные предложения, эффект акций.</li>
+        <li><b>Промо:</b> регулярное 14 дней, фрукты и овощи на выходные, праздники.</li>
+        <li><b>Бренд и магазины:</b> брендбук, фасады, ароматизация (пилот в 5–6 магазинах).</li>
+        <li><b>Digital:</b> вернуть Instagram к 120 тыс.+, свой видеоконтент.</li>
+      </ul>
+      <div class="links noprint"><a href="../makro-proekty-2027/"><b>Проекты 2027 →</b>21 проект, сравнения и бюджет</a></div>
+    </div>
+    <div>
+      <h3>Цели и KPI</h3>
+      <table>
+        <tr><th>Показатель</th><th>Цель 2027</th></tr>
+        <tr><td>Доход от партнёров</td><td>выше уровня 2026</td></tr>
+        <tr><td>Покрытие бюджета ретро-бонусом</td><td>не ниже 299%</td></tr>
+        <tr><td>Instagram</td><td>120 тыс.+</td></tr>
+        <tr><td>Магазины с экранами и звуком</td><td>55 из 55</td></tr>
+        <tr><td>Промо-циклы без срыва сроков</td><td>26 из 26</td></tr>
+        <tr><td>Брендбук</td><td>утверждён в I квартале</td></tr>
+      </table>
+    </div>
+  </div>
+  <h3>Что нужно от руководства</h3>
+  <ol>
+    <li>Решение по директору департамента и ключевым вакансиям: SMM, фото и видео, CRM, промо, trade-маркетинг.</li>
+    <li>Пересмотр оплаты под фактические обязанности.</li>
+    <li>Утвердить бюджет 2027 и оплатить работы в 13 магазинах.</li>
+    <li>Решение по долгам перед поставщиками.</li>
+    <li>Техника (компьютер, плоттер, фото и видео) и обучение команды.</li>
+  </ol>
+</section>
+
+<!-- 13 -->
+<section id="s13" class="pb">
+  <h2><span class="n">13</span>Частые вопросы аудитора и ответы</h2>
+  <p class="lead">Типовые вопросы аудита маркетинга: стратегия, бюджет, KPI, процессы, структура и компетенции.</p>
+  <details open><summary>1. Есть ли у маркетинга стратегия и цели?</summary><p>Да. Стратегия 2027 с пятью направлениями, KPI и квартальным планом. Продолжает стратегию 2025–2026 (лозунг «Makro siz uchun!»).</p></details>
+  <details open><summary>2. Какой штат и сколько работает фактически?</summary><p>Целевая структура 17 позиций, работают 7 человек, раньше около 20. Директора и начальников отделов нет.</p></details>
+  <details open><summary>3. Почему высокая текучка?</summary><p>Нагрузка 2–5 ролей на человека, оплата не пересмотрена под рост обязанностей, нет техники и обучения. Меры и запросы описаны в разделе 04.</p></details>
+  <details open><summary>4. Как распределены обязанности?</summary><p>У каждого есть зоны ответственности и список задач, приоритеты ставит заместитель директора. Таблица в разделах 02 и 03.</p></details>
+  <details open><summary>5. Как запускается промоакция и кто контролирует?</summary><p>Цикл 14 дней со сроками Д−18, Д−16, Д−14, Д−10. Список согласует маркетинг, оформление в магазинах проверяет маркетолог по фотоотчётам.</p></details>
+  <details open><summary>6. Сколько маркетинг заработал?</summary><p>3,95 млрд сум без НДС за 2026 год по SAP (по 20 октября) от 33 партнёров. Крупнейшая статья: дополнительные места продаж, 35%.</p></details>
+  <details open><summary>7. Сколько потратили и окупается ли маркетинг?</summary><p>Расходы 1,33 млрд (0,25% товарооборота). Вместе с ретро-бонусом покрытие 488%. Крупные кампании прошли за 0 сум бюджета компании.</p></details>
+  <details open><summary>8. Как составлен бюджет 2027 и почему такая сумма?</summary><p>От факта договоров 2026, промо-календаря, коммерческих предложений и проектов. 2,38 млрд, это 0,33% товарооборота. Ретро-бонус покрывает его на 299%.</p></details>
+  <details open><summary>9. Как вы выбираете подрядчиков и проверяете цены?</summary><p>Маркетинг даёт ТЗ и проверенные варианты, решение принимает закупка, главный бухгалтер и финансовый директор. Сравнение цен дало снижение расходов на 20–25%.</p></details>
+  <details open><summary>10. Как измеряется эффект акций?</summary><p>Сейчас вручную по SAP: продажи до и после. Системно измерять мешает отсутствие CRM-специалиста и системы. Это в плане 2027.</p></details>
+  <details open><summary>11. Как оформлены договоры с поставщиками на рекламу?</summary><p>По медиакиту с едиными ценами, через юристов. Доход отражается в SAP.</p></details>
+  <details open><summary>12. Какие программы используете и что не работает?</summary><p>SAP, SmartCast, Adobe, ИИ, приложение с Abex Lab. Не работает или нет: CRM и SMS, карточки на картах с ошибками, звук в магазинах, стабильный плоттер. Раздел 10.</p></details>
+  <details open><summary>13. Почему доход снизился во втором полугодии?</summary><p>Часть крупных поставщиков не работает с сетью из-за задолженности компании. Медиакит и цены обновлены, новые поставщики покупают услугу при входе.</p></details>
+  <details open><summary>14. Что с соцсетями?</summary><p>Instagram около 100 тыс. подписчиков, цель вернуть 120 тыс.+. SMM ведёт команда, видео снимаем с поставщиками и подрядчиком. Аккаунты верифицированы для защиты.</p></details>
+  <details open><summary>15. Какие главные риски?</summary><p>Управление на одном человеке, уход сотрудников, долги перед поставщиками. Раздел 11.</p></details>
+  <details open><summary>16. Что нужно, чтобы работать лучше?</summary><p>Ключевые вакансии, пересмотр оплаты, утверждённый бюджет, техника и обучение. Раздел 12.</p></details>
+  <details open><summary>17. Есть ли обучение и развитие сотрудников?</summary><p>Учимся внутри команды. Запрос на курсы и выставки подан в финансы, ждёт одобрения.</p></details>
+  <details open><summary>18. Где хранятся документы и отчёты?</summary><p>Договоры у юристов и в SAP, отчёты руководству еженедельно, материалы отдела на внутреннем сайте.</p></details>
+</section>
+
+<footer>Источники: SAP (факт 2026 по 20.10), бюджет 2027, отчёты департамента за октябрь–декабрь 2026. Данные о численности прошлых лет по оценке руководства, уточняются с HR.</footer>
+</main>
+</body>
+</html>

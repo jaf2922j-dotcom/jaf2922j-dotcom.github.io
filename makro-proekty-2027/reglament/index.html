@@ -10,14 +10,20 @@ p{margin:0 0 8px}ol,ul{margin:0 0 8px;padding-left:22px}li{margin:3px 0}
 table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:13px}th,td{border:1px solid #cfcae0;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f1eff8;font-weight:700}
 .cal td,.cal th{font-size:12px;padding:4px 6px;white-space:nowrap}.note{background:#fff8e6;border-left:4px solid #e0a400;padding:10px 12px;margin:10px 0;font-size:13.5px}
 .sig td{height:46px}.bar{max-width:860px;margin:16px auto 0;display:flex;gap:10px;justify-content:flex-end}.bar a{background:#16023f;color:#fff;padding:9px 16px;border-radius:99px;text-decoration:none;font-weight:700;font-size:14px}
-@media(max-width:700px){.doc{padding:26px 18px;margin:0;border-radius:0}table{font-size:12px}.wrap{overflow-x:auto}}
+@media screen and (max-width:700px){.doc{padding:26px 18px;margin:0;border-radius:0}table{font-size:12px}.wrap{overflow-x:auto}}
 @media print{.cal{table-layout:fixed}.cal td,.cal th{font-size:10px;padding:3px 4px;white-space:normal}body{background:#fff}.doc{box-shadow:none;margin:0;padding:0;max-width:none}.bar{display:none}h2{break-after:avoid}tr{break-inside:avoid}}
+.ig{margin:12px 0 16px;padding:16px;border:1px solid #d9d5e8;border-radius:10px;background:#faf9fd;break-inside:avoid}.ig h4{margin:0 0 12px;font-size:13.5px;text-transform:uppercase;letter-spacing:.04em;color:#3b3360}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.tl div{position:relative;padding:28px 8px 8px;border-top:5px solid #8b86b8;background:#fff;border-radius:0 0 8px 8px;font-size:11.5px;line-height:1.35}.tl em{position:absolute;top:6px;left:8px;font-style:normal;font-weight:800;font-size:12.5px;color:#16023f}.tl b{display:block;font-size:12px;margin-bottom:2px}.tl .k{border-color:#e0a400}.tl .r{border-color:#d43b3b}.tl .r em{color:#d43b3b}.tl .g{border-color:#1f9d55}.tl .g em{color:#1f9d55}
+.fl{display:grid;grid-template-columns:1fr 18px 1fr 18px 1.2fr 18px 1.6fr;align-items:center;gap:4px}.fl .n{padding:10px;border-radius:8px;background:#fff;border:1.5px solid #16023f;text-align:center;font-size:12px;font-weight:700}.fl .n small{display:block;font-weight:400;color:#555;font-size:10.5px;margin-top:3px}.fl .a{text-align:center;font-weight:900;color:#16023f}.fl .n.c{background:#16023f;color:#fff}.fl .n.c small{color:#d8d3f0}.fl .m{display:grid;gap:4px}.fl .m .n{text-align:left;border-width:1px}
+.fn{display:grid;gap:5px}.fn div{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:8px 12px;border-radius:8px;color:#fff;font-size:12px}.fn b{font-size:13px;white-space:nowrap}.fn .f1{background:#5b4fa8;margin:0}.fn .f2{background:#3b2f8a;margin:0 8%}.fn .f3{background:#16023f;margin:0 16%}.fn .f4{background:#b07d00;margin:0}
+.zn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.zn div{padding:10px;border-radius:8px;background:#fff;border:1px solid #cfcae0;font-size:12px}.zn b{display:block;font-size:13px;margin-bottom:3px}.zn .x{border-color:#d43b3b;background:#fff5f5}
+@media screen and (max-width:700px){.tl{grid-template-columns:1fr 1fr}.fl{grid-template-columns:1fr}.fl .a{transform:rotate(90deg)}.zn{grid-template-columns:1fr}.fn .f2,.fn .f3{margin:0}}
 </style></head><body>
 <div class="bar"><a href="MAKRO-Reglament-regulyarnoy-aktsii.pdf" download>Скачать PDF ↓</a></div>
 <div class="doc">
 <div class="top"><img src="../logo.png" alt="MAKRO"><small>Сеть супермаркетов MAKRO<br>Регламент № ____ от «___» __________ 2027 г.</small></div>
 <div class="app"><b>УТВЕРЖДАЮ</b>Генеральный директор<br>_________________ / ______________<br>«___» __________ 2027 г.</div>
-<h1>РЕГЛАМЕНТ</h1><p class="sub">подготовки и проведения регулярной двухнедельной акции</p>
+<h1>РЕГЛАМЕНТ</h1><p class="sub">подготовки и проведения регулярной двухнедельной акции</p><div class="note">Регламент не добавляет департаментам новой работы. Он закрепляет то, что уже делается, и фиксирует единые сроки, чтобы каждый получал данные вовремя, а покупатель видел в маркете ту цену и тот товар, что в рекламе. Сроки регламента обязательны для всех участников.</div>
 
 <h2>1. Глоссарий</h2><div class="wrap"><table><tbody><tr><td><b>Регулярная акция</b></td><td>Плановая промоакция сети MAKRO. Стартует каждые 14 дней и длится 14 дней по промо-календарю.</td></tr><tr><td><b>Промо-календарь</b></td><td>Утверждённый график регулярных акций на год: номер акции, даты старта и окончания, сроки каждого этапа.</td></tr><tr><td><b>День старта (Д)</b></td><td>Первый день действия акции в маркетах. Все сроки регламента считаются в днях до дня старта: Д−18, Д−14 и т. д.</td></tr><tr><td><b>КМ</b></td><td>Категорийный менеджер коммерческого департамента. Отвечает за товары своей категории и работу с поставщиком.</td></tr><tr><td><b>Поставщик</b></td><td>Компания, товары которой участвуют в акции и которая даёт акционную цену и компенсацию.</td></tr><tr><td><b>Ценообразование (прайсинг)</b></td><td>Подразделение, которое собирает данные всех КМ, проверяет их и консолидирует в итоговый файл акции.</td></tr><tr><td><b>Итоговый файл акции</b></td><td>Единый проверенный файл со списком товаров, акционными ценами и условиями. Единственный источник данных для всех департаментов.</td></tr><tr><td><b>Отдел заказов (автозаказ)</b></td><td>Подразделение, которое централизованно формирует заказ и отправляет его поставщикам. Поставщики везут товар через склад или напрямую в маркеты.</td></tr><tr><td><b>Коэффициент заказа</b></td><td>Множитель к обычному объёму заказа на время акции. Для глубоких акций выше.</td></tr><tr><td><b>Глубокая акция</b></td><td>Акция с большой скидкой, при которой ожидается заметный рост продаж.</td></tr><tr><td><b>Топ-10</b></td><td>10 товаров акции с наличием и остатком во всех маркетах. Рекламируются в соцсетях.</td></tr><tr><td><b>Топ-4</b></td><td>4 товара, выбранные из топ-10. Размещаются на баннерах сайта.</td></tr><tr><td><b>Тип рекламы: SMM / A4</b></td><td>Отметка КМ в файле по каждому товару: SMM — реклама в соцсетях, A4 — листовка формата A4 для маркетов.</td></tr><tr><td><b>Зона акции: Сеть / RTAS</b></td><td>Сеть — акция во всех маркетах. RTAS — акция только в маркетах Ташкента.</td></tr><tr><td><b>Парк-маркеты</b></td><td>Маркеты рядом с развлекательными местами (Magic City, Eco Park и т. п.). Ассортимент там отличается из-за расположения.</td></tr><tr><td><b>Матрица ассортимента</b></td><td>Утверждённый перечень товаров для каждого маркета.</td></tr><tr><td><b>Promo-info</b></td><td>Telegram-канал для маркетов: через него маркетинг отправляет листовки A4 на печать и размещение.</td></tr><tr><td><b>Жёлтый ценник</b></td><td>Ценник акционного товара в маркете. Ставится на все товары акции.</td></tr><tr><td><b>Недопоставка</b></td><td>Товар заказан, но поставщик привёз его не полностью или не привёз.</td></tr><tr><td><b>Жёлтые цены вне графика</b></td><td>Скидки вне промо-календаря, которые включает коммерция: распродажа остатков, товары с коротким сроком.</td></tr></tbody></table></div>
 
@@ -27,6 +33,28 @@ table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:13px}th,td
 <p>2.3. Регламент обязателен для коммерческого департамента, ценообразования, отдела заказов (автозаказ), IT, департамента маркетинга и операционного департамента.</p>
 <p>2.4. Даты акций определяются промо-календарём на год (Приложение 1).</p>
 
+<h2>Схема процесса</h2>
+<div class="ig"><h4>Сроки: отсчёт от дня старта (Д)</h4><div class="tl">
+<div><em>Д−18</em><b>КМ → поставщик</b>запрос товаров, цен, компенсации</div>
+<div><em>Д−16</em><b>КМ → ценообразование</b>проверенный файл категории, тип рекламы и зона</div>
+<div class="k"><em>Д−14</em><b>Ценообразование → все</b>итоговый файл: главный срок</div>
+<div class="r"><em>Д−10</em><b>Крайний срок</b>маркеты получили файл; позже товар не успевают заказать</div>
+<div class="g"><em>Д 0</em><b>Старт</b>товар, цены, ценники и реклама готовы</div>
+<div><em>Д+14</em><b>Итог</b>недопоставки и результат → коммерции</div></div></div>
+<div class="ig"><h4>Кто кому передаёт</h4><div class="fl">
+<div class="n">Поставщик<small>товары, цены, компенсация</small></div><div class="a">→</div>
+<div class="n">Коммерция (КМ)<small>проверка, SMM/A4, зона</small></div><div class="a">→</div>
+<div class="n c">Ценообразование<small>сбор, проверка, консолидация, итоговый файл</small></div><div class="a">→</div>
+<div class="m"><div class="n">Отдел заказов<small>заказ у поставщиков с коэффициентом</small></div><div class="n">Маркетинг<small>топ-товары, подпись КМ, реклама</small></div><div class="n">Операционный<small>маркеты: места, выкладка, ценники</small></div><div class="n">IT<small>акция в системах</small></div></div></div></div>
+<div class="ig"><h4>Какие товары куда идут в рекламе</h4><div class="fn">
+<div class="f1"><b>Все товары акции</b>каталог на сайте и жёлтый ценник в маркетах</div>
+<div class="f2"><b>Топ-10</b>реклама в соцсетях; остаток во всех маркетах зоны</div>
+<div class="f3"><b>Топ-4 из топ-10</b>баннеры на сайте</div>
+<div class="f4"><b>A4 (отметка КМ)</b>листовка через Telegram-канал Promo-info: маркеты печатают и ставят</div></div></div>
+<div class="ig"><h4>Где должен быть товар, чтобы его рекламировать</h4><div class="zn">
+<div><b>Сеть</b>есть и в остатке во всех маркетах</div>
+<div><b>RTAS</b>есть и в остатке во всех маркетах Ташкента</div>
+<div class="x"><b>Исключение: парк-маркеты</b>Magic City, Eco Park и т. п.: ассортимент другой, проверяется по матрице</div></div></div>
 <h2>3. Участники и зона ответственности</h2><div class="wrap"><table><thead><tr><th>Участник</th><th>Отвечает за</th></tr></thead><tbody>
 <tr><td><b>Коммерческий департамент (КМ)</b></td><td>Товары, акционные цены и компенсация от поставщиков, проверка данных своей категории, подпись под рекламой</td></tr>
 <tr><td><b>Ценообразование</b></td><td>Сбор, проверка и консолидация данных всех КМ, итоговый файл акции и его рассылка</td></tr>
@@ -58,7 +86,7 @@ table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:13px}th,td
 
 <h2>6. Акции вне графика (жёлтые цены)</h2>
 <p>6.1. Жёлтые цены включает коммерческий департамент и передаёт в ценообразование.</p>
-<p>6.2. Коммерция обязана одновременно уведомить операционный департамент (маркеты) и маркетинг.</p>
+<p>6.2. Коммерция в тот же день уведомляет операционный департамент (маркеты) и маркетинг. Без уведомления маркеты не знают о скидке, а покупатель видит разные цены.</p>
 <p>6.3. Товары на распродаже остатков и с коротким сроком маркетинг публикует только при наличии по сети, по Ташкенту или по долине. Иначе возможны конфликты с покупателями.</p>
 
 <h2>7. Контроль и отчётность</h2>
@@ -66,7 +94,7 @@ table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:13px}th,td
 <p>7.2. После каждой акции отдел заказов и коммерция подводят итог: рост продаж и коэффициент по акционным товарам, недопоставки, выводы для следующей акции.</p>
 
 <h2>8. Нарушение сроков</h2>
-<p>8.1. Если итоговый файл не передан до Д−10, срок считается сорванным. Ответственный департамент сразу уведомляет все стороны.</p>
+<p>8.1. Сроки регламента обязательны. Если итоговый файл не передан до Д−10, срок считается сорванным. Департамент, на этапе которого произошла задержка, сразу уведомляет все стороны и называет новую дату.</p>
 <p>8.2. Состав такой акции сокращается до товаров, которые есть в остатке, или старт переносится по решению руководства.</p>
 <p>8.3. Маркетинг не запускает рекламу на позиции, по которым заказ не сформирован или товара нет в наличии.</p>
 
